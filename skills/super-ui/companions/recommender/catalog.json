@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "presets": {
+    "apple-liquid-glass": {
+      "name": "Apple Liquid Glass",
+      "file": "companions/presets/apple-liquid-glass.md",
+      "companion": "companions/apple-liquid-glass/SKILL.md",
+      "themeDefault": "dark",
+      "glassMode": "full-translucent",
+      "palette": {
+        "canvas": "Translucent wallpaper bleed (neutral charcoal #14161C)",
+        "surface": "rgba(255,255,255,0.055) uniform Bento",
+        "border": "rgba(255,255,255,0.12) specular hairline",
+        "text": "#F5F6F8 / rgba(245,246,248,0.68)",
+        "accent": "#0A84FF"
+      }
+    },
+    "tahoe-inset-workspace": {
+      "name": "Tahoe Inset Workspace",
+      "file": "companions/presets/tahoe-inset-workspace.md",
+      "companion": "companions/tahoe-minimal-glass/SKILL.md",
+      "themeDefault": "adaptive",
+      "glassMode": "chrome-only",
+      "palette": {
+        "canvas": "Outer frosted rail rgba(14,16,22,0.78) / #F4F5F8",
+        "surface": "Matte Inset Sheet #101217 (dark) / #FFFFFF (light)",
+        "border": "1px hairline rgba(255,255,255,0.08) / rgba(15,23,42,0.08)",
+        "text": "#F3F4F6 / #0F172A",
+        "accent": "#3B82F6 (dark) / #2563EB (light)"
+      }
+    },
+    "linear-precision-dark": {
+      "name": "Linear Precision Dark",
+      "file": "companions/presets/linear-precision-dark.md",
+      "companion": null,
+      "themeDefault": "dark",
+      "glassMode": "palette-only",
+      "palette": {
+        "canvas": "#08090B",
+        "surface": "#0F1014 -> #15171D tonal layers",
+        "border": "rgba(255,255,255,0.075)",
+        "text": "#F7F8F8 / #9BA1A6",
+        "accent": "#5E6AD2"
+      }
+    },
+    "swiss-editorial-light": {
+      "name": "Swiss Editorial Light",
+      "file": "companions/presets/swiss-editorial-light.md",
+      "companion": null,
+      "themeDefault": "light",
+      "glassMode": "header-only",
+      "palette": {
+        "canvas": "#FAF9F6 (warm porcelain)",
+        "surface": "#FFFFFF crisp focal card / #F2F0EC subtle",
+        "border": "#E5E2DC",
+        "text": "#18181B / #52525B",
+        "accent": "#18181B (monochrome ink)"
+      }
+    },
+    "cupertino-native-ios": {
+      "name": "Cupertino Native iOS",
+      "file": "companions/presets/cupertino-native-ios.md",
+      "companion": "companions/cross-platform-parity/SKILL.md",
+      "themeDefault": "adaptive",
+      "glassMode": "ios26-native-chrome",
+      "palette": {
+        "canvas": "systemGroupedBackground (#F2F2F7 / #000000)",
+        "surface": "secondarySystemGroupedBackground (#FFFFFF / #1C1C1E)",
+        "border": "0.5pt native hairline separator",
+        "text": ".primary / .secondary (Dynamic Type)",
+        "accent": "#007AFF / #0A84FF"
+      }
+    },
+    "minimal-bento-showcase": {
+      "name": "Minimal Bento Showcase",
+      "file": "companions/presets/minimal-bento-showcase.md",
+      "companion": null,
+      "themeDefault": "adaptive",
+      "glassMode": "pill-nav-only",
+      "palette": {
+        "canvas": "#FFFFFF (light) / #09090B (dark)",
+        "surface": "#F5F5F7 (light) / #111114 (dark) matte Bento",
+        "border": "rgba(0,0,0,0.08) / rgba(255,255,255,0.09)",
+        "text": "#1D1D1F / #FAFAFA",
+        "accent": "#1D1D1F or #0071E3"
+      }
+    }
+  },
+  "archetypes": [
+    {
+      "id": "vpn-network-control",
+      "title": "VPN / Proxy / Network Control App",
+      "platforms": ["macos", "ios", "cross-platform"],
+      "primaryPreset": "apple-liquid-glass",
+      "secondaryPreset": "cupertino-native-ios",
+      "keywords": [
+        "vpn", "proxy", "loon", "t-vpn", "clash", "network", "tunnel", "node", "latency",
+        "ping", "firewall", "dns", "mang", "ket noi", "server list", "traffic", "wireguard",
+        "liquid glass"
+      ],
+      "shell": {
+        "macos": "Borderless FullSizeContentView + 220px NSVisualEffectView sidebar + uniform frosted Bento status/node cards + Glass Opacity slider",
+        "ios": "iOS 26 floating glass TabView + Hero connect pill + 2-column Bento telemetry tiles + Node sheet",
+        "web": "Electron/WKWebView frosted shell (--glass-opacity 0.72) over calm backdrop + 16px Bento cards"
+      },
+      "brandRefs": [
+        "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/raycast/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/swift-ios-ui/swiftui-liquid-glass/SKILL.md",
+        "engines/emil-design/apple-design/SKILL.md"
+      ],
+      "antiSlop": [
+        "Zero blue/purple canvas tint — keep glass neutral charcoal/milk so wallpaper shines naturally",
+        "Never mix opaque grey boxes with translucent Bento tiles in the same grid",
+        "Latency/speed numbers must use tabular-nums / .monospacedDigit()"
+      ]
+    },
+    {
+      "id": "macos-utility-menubar",
+      "title": "macOS Native Utility / Menu Bar App",
+      "platforms": ["macos"],
+      "primaryPreset": "apple-liquid-glass",
+      "secondaryPreset": "tahoe-inset-workspace",
+      "keywords": [
+        "menubar", "menu bar", "macos app", "mac app", "utility", "launcher", "clipboard",
+        "window manager", "popover", "raycast", "system monitor", "audio", "screenshot",
+        "tien ich mac", "thanh menu", "appkit", "swiftui mac"
+      ],
+      "shell": {
+        "macos": "MenuBarExtra / NSPopover (340-400px frosted glass) + optional Settings window with native sidebar",
+        "ios": "Compact companion widget + quick control sheet",
+        "web": "Not primary; use Electron/WKWebView shell with native traffic lights if cross-platform"
+      },
+      "brandRefs": [
+        "engines/design-md/raycast/DESIGN.md",
+        "engines/design-md/apple/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dimillian-swiftui/macos-menubar-tuist-app/SKILL.md",
+        "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/hig-agent-skills/SKILL.md"
+      ],
+      "antiSlop": [
+        "Popover must stay compact (<= 400px wide) with keyboard shortcuts visible",
+        "No web-style hamburger menus or oversized hero banners inside a macOS utility",
+        "Always honor NSWorkspace.accessibilityDisplayShouldReduceTransparency"
+      ]
+    },
+    {
+      "id": "saas-workspace-admin",
+      "title": "SaaS Workspace / Team Portal / Admin Console",
+      "platforms": ["web", "macos", "cross-platform"],
+      "primaryPreset": "tahoe-inset-workspace",
+      "secondaryPreset": "linear-precision-dark",
+      "keywords": [
+        "saas", "workspace", "admin", "portal", "team", "project", "kanban", "workflow",
+        "settings", "billing", "multi-tenant", "quan ly", "he thong", "phan mem", "bang dieu khien"
+      ],
+      "shell": {
+        "web": "232px frosted outer rail + solid 13px Inset Content Sheet + 52px topbar with ⌘K + 1px structural KPI strip + clean table",
+        "macos": "NavigationSplitView + NSVisualEffectView sidebar + crisp solid content pane",
+        "ios": "TabView (Overview, Tasks, Inbox, Settings) + NavigationStack detail push"
+      },
+      "brandRefs": [
+        "engines/design-md/linear.app/DESIGN.md",
+        "engines/design-md/vercel/DESIGN.md",
+        "engines/design-md/stripe/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/interface-design/SKILL.md",
+        "engines/vercel-ui/web-design-guidelines/SKILL.md",
+        "engines/shadcn/shadcn/SKILL.md"
+      ],
+      "antiSlop": [
+        "Never apply backdrop-blur onto dense data tables or form inputs — keep Inset Sheet solid matte",
+        "Zero gradient backgrounds on KPI cards or charts",
+        "Mobile (<768px) collapses sidebar to bottom sheet/drawer without horizontal scroll"
+      ]
+    },
+    {
+      "id": "crm-ops-dashboard",
+      "title": "CRM / Orders / Inventory & Operations Dashboard",
+      "platforms": ["web", "macos", "cross-platform"],
+      "primaryPreset": "tahoe-inset-workspace",
+      "secondaryPreset": "swiss-editorial-light",
+      "keywords": [
+        "crm", "order", "orders", "inventory", "warehouse", "erp", "pos", "sales",
+        "customer", "invoice", "don hang", "quan ly don hang", "quan ly kho", "kho",
+        "khach hang", "hoa don", "ban hang", "doanh thu", "bao cao", "print", "in an", "nhan vien"
+      ],
+      "shell": {
+        "web": "232px rail + solid Inset Content Sheet + sticky filter/search bar + dense sortable table + 420px right slide-over record inspector",
+        "macos": "3-column NavigationSplitView (Filters -> List/Table -> Record Inspector)",
+        "ios": "Searchable list with status filter chips + detail sheet + bottom action bar"
+      },
+      "brandRefs": [
+        "engines/design-md/shopify/DESIGN.md",
+        "engines/design-md/stripe/DESIGN.md",
+        "engines/design-md/mercury/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-uiux/ux-patterns/dashboard-designer/SKILL.md",
+        "engines/dnd-uiux/vietnamese/vn-design-system-ux/SKILL.md",
+        "engines/shadcn/shadcn/SKILL.md"
+      ],
+      "antiSlop": [
+        "Use crisp 1px structural grid for KPIs instead of 6 detached shadowed cards",
+        "Right-align prices/quantities with tabular-nums; keep status badges subtle (dot + 10% tint)",
+        "Preserve Vietnamese diacritics and currency formatting (VND) cleanly without truncation"
+      ]
+    },
+    {
+      "id": "dev-tool-console",
+      "title": "Developer Tool / API Console / Cloud Infrastructure UI",
+      "platforms": ["web", "macos"],
+      "primaryPreset": "linear-precision-dark",
+      "secondaryPreset": "tahoe-inset-workspace",
+      "keywords": [
+        "developer", "devtools", "api", "cli", "logs", "deploy", "deployment", "database",
+        "sql", "webhook", "sdk", "terminal", "git", "ci/cd", "monitoring", "telemetry",
+        "observability", "server", "docker", "cloudflare", "vercel", "supabase"
+      ],
+      "shell": {
+        "web": "220px collapsible rail + dark tonal canvas (#08090B) + crisp monospace log/JSON viewer + ⌘K command bar",
+        "macos": "Native split view with monospace inspector, keyboard shortcuts (⌘K, ⌘Enter), and minimal toolbar",
+        "ios": "Read-only incident alert & status summary list (Cupertino Native)"
+      },
+      "brandRefs": [
+        "engines/design-md/vercel/DESIGN.md",
+        "engines/design-md/linear.app/DESIGN.md",
+        "engines/design-md/supabase/DESIGN.md",
+        "engines/design-md/resend/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/interface-design/SKILL.md",
+        "engines/vercel-ui/web-design-guidelines/SKILL.md",
+        "engines/emil-design/emil-design-eng/SKILL.md"
+      ],
+      "antiSlop": [
+        "Zero neon cyberpunk glow on code blocks or status indicators",
+        "Keyboard navigation (↑/↓, Enter, ⌘K) must work on every primary list",
+        "Code/log panes must support copy-with-feedback without shifting layout"
+      ]
+    },
+    {
+      "id": "ai-chat-copilot",
+      "title": "AI Chat / Copilot / Conversational Workspace",
+      "platforms": ["web", "ios", "macos", "cross-platform"],
+      "primaryPreset": "swiss-editorial-light",
+      "secondaryPreset": "linear-precision-dark",
+      "keywords": [
+        "ai", "chat", "chatbot", "copilot", "assistant", "llm", "prompt", "agent",
+        "rag", "voice", "tro ly", "hoi dap", "claude", "gpt", "streaming", "artifact"
+      ],
+      "shell": {
+        "web": "Collapsible 260px thread history + centered 68ch streaming thread + sticky bottom composer pill + optional side artifact pane",
+        "ios": "Native NavigationStack + edge-swipe thread drawer + bottom glass composer pill above keyboard",
+        "macos": "NavigationSplitView + translucent sidebar + centered 68ch reading column + ⌘K model switcher"
+      },
+      "brandRefs": [
+        "engines/design-md/claude/DESIGN.md",
+        "engines/design-md/cursor/DESIGN.md",
+        "engines/design-md/raycast/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-uiux/ux-patterns/chatbot-ui-patterns/SKILL.md",
+        "engines/dnd-uiux/minimal-systems/readable-measure/SKILL.md",
+        "engines/emil-design/emil-design-eng/SKILL.md"
+      ],
+      "antiSlop": [
+        "Never stretch AI prose full-width (1400px) — clamp reading measure to 65-72ch",
+        "Avoid cheesy sparkle icons everywhere or glowing rainbow borders on the prompt box",
+        "Streaming responses must never hijack user scroll if they scrolled up"
+      ]
+    },
+    {
+      "id": "finance-banking-expense",
+      "title": "Personal Finance / Banking / Expense & Crypto Clarity",
+      "platforms": ["ios", "web", "cross-platform"],
+      "primaryPreset": "swiss-editorial-light",
+      "secondaryPreset": "cupertino-native-ios",
+      "keywords": [
+        "finance", "fintech", "bank", "banking", "expense", "budget", "wallet", "money",
+        "invoice", "payment", "crypto", "trading", "chi tieu", "tai chinh", "vi tien",
+        "ngan hang", "so thu chi", "thanh toan", "chuyen khoan"
+      ],
+      "shell": {
+        "ios": "Cupertino TabView (Overview, Transactions, Budget, Settings) + grouped cards + tabular numeric balance + quick-add sheet",
+        "web": "Clean topbar or calm sidebar + generous card padding + tabular ledger table + calm monochrome action bar",
+        "macos": "2-pane account sidebar + transaction ledger + right detail inspector"
+      },
+      "brandRefs": [
+        "engines/design-md/mercury/DESIGN.md",
+        "engines/design-md/wise/DESIGN.md",
+        "engines/design-md/revolut/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/swift-ios-ui/swiftui-patterns/SKILL.md",
+        "engines/dnd-uiux/vietnamese/viet-font-kit/SKILL.md",
+        "engines/impeccable/SKILL.md"
+      ],
+      "antiSlop": [
+        "Zero flashy casino/neon colors in financial charts — use calm ink + 1 restrained semantic green/red only for +/- delta",
+        "Every monetary figure must use tabular-nums and consistent decimal/currency alignment",
+        "Destructive transfers require explicit two-step confirmation sheet"
+      ]
+    },
+    {
+      "id": "ios-consumer-utility",
+      "title": "iOS Native Consumer Utility & Everyday Tool",
+      "platforms": ["ios"],
+      "primaryPreset": "cupertino-native-ios",
+      "secondaryPreset": "apple-liquid-glass",
+      "keywords": [
+        "ios app", "iphone", "ipad", "swiftui", "mobile app", "scanner", "timer",
+        "weather", "widget", "converter", "reminder", "alarm", "app dien thoai", "ung dung ios"
+      ],
+      "shell": {
+        "ios": "iOS 26 floating glass TabView (max 4 tabs) + NavigationStack + large-to-inline title + medium/large sheets + WidgetKit extension",
+        "macos": "Universal Catalyst / SwiftUI Mac window with sidebar",
+        "web": "Mobile-first PWA with bottom tab bar and safe-area-inset support"
+      },
+      "brandRefs": [
+        "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/oura/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/swift-ios-ui/swiftui-navigation/SKILL.md",
+        "engines/swiftui-expert/SKILL.md"
+      ],
+      "antiSlop": [
+        "Never build custom non-native bottom bars that ignore home-indicator safe area",
+        "Respect 44x44pt minimum touch targets and Dynamic Type scaling",
+        "Do not wrap every list row in glass — keep lists solid inside grouped background"
+      ]
+    },
+    {
+      "id": "health-habit-tracker",
+      "title": "Health / Fitness / Habit & Mindfulness Tracker",
+      "platforms": ["ios", "web", "cross-platform"],
+      "primaryPreset": "cupertino-native-ios",
+      "secondaryPreset": "swiss-editorial-light",
+      "keywords": [
+        "health", "habit", "fitness", "workout", "sleep", "meditation", "sport",
+        "basketball", "tracker", "suc khoe", "thoi quen", "tap luyen", "bong ro", "chay bo"
+      ],
+      "shell": {
+        "ios": "Today ring/summary hero card + calm daily checklist + clean streak calendar + native HealthKit permission sheet",
+        "web": "Clean single-column or 2-column Bento summary + 7-day/30-day calm heatmap + quick check-in",
+        "macos": "Compact companion dashboard with weekly progress view"
+      },
+      "brandRefs": [
+        "engines/design-md/oura/DESIGN.md",
+        "engines/design-md/apple/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/swift-ios-ui/swiftui-animation/SKILL.md",
+        "engines/emil-design/mobile-native/SKILL.md",
+        "engines/hig-agent-skills/SKILL.md"
+      ],
+      "antiSlop": [
+        "Zero aggressive neon fitness-bro gradients or cluttered gamification badges",
+        "Use calm semantic typography and gentle haptic feedback on check-off",
+        "Charts must prioritize legibility over decorative gradients"
+      ]
+    },
+    {
+      "id": "docs-knowledge-base",
+      "title": "Documentation / Wiki / Knowledge Base Portal",
+      "platforms": ["web"],
+      "primaryPreset": "swiss-editorial-light",
+      "secondaryPreset": "linear-precision-dark",
+      "keywords": [
+        "docs", "documentation", "wiki", "knowledge", "guide", "help center", "api docs",
+        "tai lieu", "huong dan", "tri thuc", "blog", "article", "markdown"
+      ],
+      "shell": {
+        "web": "56px sticky hairline header (with ⌘K search) + 240px left tree + 68ch centered prose + 200px right TOC",
+        "macos": "Sidebar outline + crisp reader pane",
+        "ios": "Searchable list + distraction-free reader view"
+      },
+      "brandRefs": [
+        "engines/design-md/mintlify/DESIGN.md",
+        "engines/design-md/notion/DESIGN.md",
+        "engines/design-md/stripe/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-uiux/minimal-systems/readable-measure/SKILL.md",
+        "engines/dnd-uiux/minimal-systems/light-mode-paper-technical/SKILL.md",
+        "engines/vercel-ui/web-design-guidelines/SKILL.md"
+      ],
+      "antiSlop": [
+        "Do not exceed 72ch line width on prose",
+        "Code snippets must have clean contrast, language tag, and 1-click copy",
+        "Zero noisy floating popups or newsletter modals blocking reading"
+      ]
+    },
+    {
+      "id": "notes-writing-editor",
+      "title": "Notes / Markdown / Distraction-Free Writing App",
+      "platforms": ["macos", "ios", "web", "cross-platform"],
+      "primaryPreset": "swiss-editorial-light",
+      "secondaryPreset": "tahoe-inset-workspace",
+      "keywords": [
+        "note", "notes", "writing", "editor", "markdown", "journal", "diary",
+        "ghi chu", "so tay", "viet lach", "notion", "obsidian", "bear"
+      ],
+      "shell": {
+        "macos": "Collapsible 220px frosted folder sidebar + crisp paper/dark-ink editor (66ch max) + minimal floating format bar",
+        "ios": "Clean folder list -> swipeable note editor with keyboard accessory toolbar",
+        "web": "Toggleable left tree + centered block/markdown editor + ⌘K quick-switcher"
+      },
+      "brandRefs": [
+        "engines/design-md/notion/DESIGN.md",
+        "engines/design-md/claude/DESIGN.md",
+        "engines/design-md/apple/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-uiux/minimal-systems/clean-minimal-beige-light-mode/SKILL.md",
+        "engines/dnd-uiux/minimal-systems/readable-measure/SKILL.md",
+        "engines/dimillian-swiftui/swiftui-ui-patterns/SKILL.md"
+      ],
+      "antiSlop": [
+        "Editor chrome must fade out of the way when typing",
+        "Avoid 3-row MS Word ribbon toolbars — keep formatting inline or slash-triggered",
+        "Support Dark + Warm Paper Light cleanly"
+      ]
+    },
+    {
+      "id": "booking-calendar-scheduling",
+      "title": "Booking / Calendar / Appointment Scheduling Flow",
+      "platforms": ["web", "ios", "cross-platform"],
+      "primaryPreset": "swiss-editorial-light",
+      "secondaryPreset": "tahoe-inset-workspace",
+      "keywords": [
+        "booking", "calendar", "schedule", "appointment", "reservation", "slot", "event",
+        "dat lich", "lich hen", "thoi khoa bieu", "cal.com", "meeting"
+      ],
+      "shell": {
+        "web": "Centered split booking card (Left: host/service summary · Center: clean month grid · Right: time slot pills -> confirmation form)",
+        "ios": "Clean horizontal date strip + time-slot grid + bottom confirmation sheet",
+        "macos": "Split calendar grid + compact event inspector sidebar"
+      },
+      "brandRefs": [
+        "engines/design-md/cal/DESIGN.md",
+        "engines/design-md/airbnb/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-uiux/ux-patterns/form-design/SKILL.md",
+        "engines/emil-design/emil-design-eng/SKILL.md",
+        "engines/shadcn/shadcn/SKILL.md"
+      ],
+      "antiSlop": [
+        "Timezone detection must be explicit and editable inline",
+        "Keep booking wizard <= 2 steps without distracting marketing banners",
+        "Selected slot and confirmation state must stay crystal clear"
+      ]
+    },
+    {
+      "id": "ecommerce-storefront",
+      "title": "Minimal E-Commerce / Product Catalog & Checkout",
+      "platforms": ["web", "ios", "cross-platform"],
+      "primaryPreset": "minimal-bento-showcase",
+      "secondaryPreset": "swiss-editorial-light",
+      "keywords": [
+        "ecommerce", "shop", "store", "storefront", "catalog", "cart", "checkout",
+        "product", "ban hang", "cua hang", "gio hang", "san pham", "thuong mai"
+      ],
+      "shell": {
+        "web": "Clean 56px navbar (Search, Category, Cart badge) + crisp 3/4-col product grid (neutral #F5F5F7 photo tiles) + slide-over cart drawer",
+        "ios": "Searchable product grid + zoom transition detail view + Apple Pay / sticky bottom buy bar",
+        "macos": "Not primary storefront target; use Web/iOS"
+      },
+      "brandRefs": [
+        "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/shopify/DESIGN.md",
+        "engines/design-md/airbnb/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/taste-skill/SKILL.md",
+        "engines/vercel-ui/web-design-guidelines/SKILL.md",
+        "engines/dnd-uiux/ux-patterns/form-design/SKILL.md"
+      ],
+      "antiSlop": [
+        "Let product photography provide color — keep UI chrome monochrome and calm",
+        "Zero flashing countdown timers, fake urgency popups, or badge overload on cards",
+        "Checkout form must fit cleanly in 1 focused column with inline validation"
+      ]
+    },
+    {
+      "id": "media-player-gallery",
+      "title": "Media Player / Photo / Video Studio & Gallery",
+      "platforms": ["macos", "ios", "web", "cross-platform"],
+      "primaryPreset": "apple-liquid-glass",
+      "secondaryPreset": "minimal-bento-showcase",
+      "keywords": [
+        "media", "player", "music", "podcast", "video", "photo", "gallery", "studio",
+        "editor", "audio", "nhac", "anh", "thu vien", "phat nhac", "trinh phat"
+      ],
+      "shell": {
+        "macos": "Translucent library sidebar + dark neutral canvas + floating bottom glass transport pill",
+        "ios": "Grid/cover feed + floating glass mini-player above TabBar + interactive sheet expansion",
+        "web": "Dark neutral stage (#09090B) + clean grid + sticky frosted transport bar"
+      },
+      "brandRefs": [
+        "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/figma/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/emil-design/gestures/SKILL.md",
+        "engines/swift-ios-ui/swiftui-animation/SKILL.md"
+      ],
+      "antiSlop": [
+        "Zero competing colors around photos/videos — keep surrounds neutral dark or neutral paper",
+        "Transport/playback controls use clean floating glass over artwork, not bulky opaque bars",
+        "Transitions between mini-player and full player must feel continuous"
+      ]
+    },
+    {
+      "id": "product-landing-showcase",
+      "title": "Product Launch / SaaS Landing Page / Portfolio",
+      "platforms": ["web"],
+      "primaryPreset": "minimal-bento-showcase",
+      "secondaryPreset": "swiss-editorial-light",
+      "keywords": [
+        "landing", "landing page", "marketing", "homepage", "website", "portfolio",
+        "launch", "showcase", "gioi thieu", "trang chu", "cong ty", "san pham"
+      ],
+      "shell": {
+        "web": "Floating pill navbar + crisp Hero (<= 2 CTAs + real product frame) + 12-col Minimal Bento feature grid + clean pricing + quiet footer",
+        "macos": "Not applicable (web)",
+        "ios": "Responsive mobile stack with 16px side margins"
+      },
+      "brandRefs": [
+        "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/vercel/DESIGN.md",
+        "engines/design-md/linear.app/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/taste-skill/SKILL.md",
+        "engines/impeccable/SKILL.md",
+        "engines/emil-design/animate/SKILL.md"
+      ],
+      "antiSlop": [
+        "Ban generic AI purple/cyan gradient hero text, glowing orbs, and floating 3D blobs",
+        "Limit page to 4-5 high-signal sections; every Bento card shows concrete product value",
+        "Only animate transform/opacity cleanly with prefers-reduced-motion respected"
+      ]
+    },
+    {
+      "id": "settings-onboarding-forms",
+      "title": "Settings / Onboarding / Multi-Step Form & Auth",
+      "platforms": ["web", "ios", "macos", "cross-platform"],
+      "primaryPreset": "tahoe-inset-workspace",
+      "secondaryPreset": "swiss-editorial-light",
+      "keywords": [
+        "settings", "preferences", "onboarding", "auth", "login", "signup", "profile",
+        "form", "wizard", "cai dat", "dang nhap", "dang ky", "ho so", "bieu mau"
+      ],
+      "shell": {
+        "web": "Centered 560-680px hairline section cards (Auth: 400px clean card) with clear labels, inline validation, and sticky save bar when dirty",
+        "ios": "Cupertino grouped inset Form with toggle rows and clean destructive section",
+        "macos": "Native TabView Settings window (480-640px) or inset section stack"
+      },
+      "brandRefs": [
+        "engines/design-md/cal/DESIGN.md",
+        "engines/design-md/stripe/DESIGN.md",
+        "engines/design-md/apple/DESIGN.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-uiux/ux-patterns/form-design/SKILL.md",
+        "engines/dnd-uiux/ux-patterns/onboarding-design/SKILL.md",
+        "engines/dnd-uiux/ux-patterns/error-handling-ux/SKILL.md"
+      ],
+      "antiSlop": [
+        "Never rely on placeholder text as the only field label",
+        "Never block entire screen with flashy onboarding carousels — get user to value in <= 3 clean steps",
+        "Error messages must sit calmly below the exact invalid input with clear recovery action"
+      ]
+    }
+  ]
+}

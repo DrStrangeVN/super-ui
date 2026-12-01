@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T15:54:05.401Z",
+  "engines": {
+    "design-md": {
+      "type": "git",
+      "repo": "https://github.com/VoltAgent/awesome-design-md.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "fcc70284932276d085f01ef9f83edde90b1258cb",
+      "commitDate": "2026-10-28T18:45:37+03:00",
+      "fileCount": 41
+    },
+    "dimillian-swiftui": {
+      "type": "git",
+      "repo": "https://github.com/Dimillian/Skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "commitDate": "2026-03-29T17:28:00+02:00",
+      "fileCount": 50
+    },
+    "dnd-uiux": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "fd0c17a5d9cb97d169946224d87d6c089fbe2c75",
+      "commitDate": "2026-11-30T12:45:19+07:00",
+      "fileCount": 173
+    },
+    "emil-design": {
+      "type": "git",
+      "repo": "https://github.com/emilkowalski/skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "commitDate": "2026-11-29T18:58:00+01:00",
+      "fileCount": 30
+    },
+    "hig-agent-skills": {
+      "type": "git",
+      "repo": "https://github.com/justinwetch/HIGAgentSkills.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "2206ff935b4affa9ad249a5399a3e8e29f5f6edd",
+      "commitDate": "2026-10-17T14:01:22-08:00",
+      "fileCount": 356
+    },
+    "impeccable": {
+      "type": "git",
+      "repo": "https://github.com/pbakaus/impeccable.git",
+      "license": "Apache-2.0",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "be9e2608003a9eb5248ce021c92789c014fd3360",
+      "commitDate": "2026-12-01T17:34:11+05:00",
+      "fileCount": 63
+    },
+    "interface-design": {
+      "type": "git",
+      "repo": "https://github.com/Dammyjay93/interface-design.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "2f9be3206855bcb2d1d0af262c8bae25cba6658d",
+      "commitDate": "2026-06-20T13:32:44+02:00",
+      "fileCount": 2
+    },
+    "shadcn": {
+      "type": "git",
+      "repo": "https://github.com/shadcn-ui/ui.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
+      "commitDate": "2026-11-30T16:42:40+04:00",
+      "fileCount": 30
+    },
+    "swift-ios-ui": {
+      "type": "git",
+      "repo": "https://github.com/dpearson2699/swift-ios-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "8d90fd121a263355a4fb44fd082af1416a5c1c2a",
+      "commitDate": "2026-07-31T16:22:31-04:00",
+      "fileCount": 53
+    },
+    "swiftui-expert": {
+      "type": "git",
+      "repo": "https://github.com/AvdLee/SwiftUI-Agent-Skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "62bd760f005093d1e2e4de5db156e456a5f96400",
+      "commitDate": "2026-11-06T08:39:42Z",
+      "fileCount": 49
+    },
+    "taste-skill": {
+      "type": "git",
+      "repo": "https://github.com/Leonxlnx/taste-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "commitDate": "2026-11-27T00:58:09+01:00",
+      "fileCount": 37
+    },
+    "ui-ux-local": {
+      "type": "local",
+      "repo": "local://agents/skills/ui-ux",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "version": "local-2026-12-01",
+      "fileCount": 53
+    },
+    "ui-ux-pro-max": {
+      "type": "git",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
+      "commitDate": "2026-12-01T20:09:23+07:00",
+      "fileCount": 210
+    },
+    "vercel-ui": {
+      "type": "git",
+      "repo": "https://github.com/vercel-labs/agent-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "commitDate": "2026-11-20T11:19:46-08:00",
+      "fileCount": 68
+    }
+  },
+  "trackedRuntimes": {
+    "base-ui": {
+      "repo": "https://github.com/mui/base-ui.git",
+      "branch": "master",
+      "role": "Unstyled accessible React primitives (Radix successor)",
+      "sha": "ecd391a1e65ed44f4dc837ae8d5ddba03fb08601"
+    },
+    "lucide": {
+      "repo": "https://github.com/lucide-icons/lucide.git",
+      "branch": "main",
+      "role": "Clean uniform 1.5px/2px SVG icon set",
+      "sha": "3eed6ae68ecea9ca3534f7ada9833ff9b00cd01a"
+    },
+    "motion": {
+      "repo": "https://github.com/motiondivision/motion.git",
+      "branch": "main",
+      "role": "Spring-physics & gesture animation runtime for React/Web",
+      "sha": "6390e6d2ddde40128258aaa0499587505f008f1e"
+    },
+    "radix-primitives": {
+      "repo": "https://github.com/radix-ui/primitives.git",
+      "branch": "main",
+      "role": "Accessible unstyled UI primitives for React",
+      "sha": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3"
+    },
+    "shadcn-ui": {
+      "repo": "https://github.com/shadcn-ui/ui.git",
+      "branch": "main",
+      "role": "Copy-paste composable React/Tailwind component architecture",
+      "sha": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7"
+    },
+    "sonner": {
+      "repo": "https://github.com/emilkowalski/sonner.git",
+      "branch": "main",
+      "role": "Opinionated minimal toast notification component",
+      "sha": "8e4662b39255120b62138312058f5d77c0139a5e"
+    },
+    "tailwindcss": {
+      "repo": "https://github.com/tailwindlabs/tailwindcss.git",
+      "branch": "main",
+      "role": "Utility-first CSS engine & v4 design token compiler",
+      "sha": "f95406ebb8d9c53d377e0ebb5467c318704c93cf"
+    },
+    "vaul": {
+      "repo": "https://github.com/emilkowalski/vaul.git",
+      "branch": "main",
+      "role": "Native-feeling unstyled drawer/sheet primitive for mobile web",
+      "sha": "3e97aac6a38e4481bade71d7233ed6002e80f9b0"
+    },
+    "web-interface-guidelines": {
+      "repo": "https://github.com/vercel-labs/web-interface-guidelines.git",
+      "branch": "main",
+      "role": "Vercel production web UI & interaction standards",
+      "sha": "434b7f91364665f2f733b310ec54809bf8f37937"
+    }
+  }
+}

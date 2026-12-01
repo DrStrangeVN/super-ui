@@ -1,0 +1,45 @@
+# design-md — Curated Minimalist Brand DESIGN.md Index
+
+Upstream: https://github.com/VoltAgent/awesome-design-md.git
+
+Only restrained, clean, non-gaudy brand systems are vendored here (20 curated brands across 4 aesthetic families). Load **1–2** matching `DESIGN.md` files recommended by `super-ui-recommend`.
+
+## Apple & Native OS
+
+| Brand | Spec | Best Used For |
+|---|---|---|
+| `apple` | [apple/DESIGN.md](apple/DESIGN.md) | iOS/macOS native apps, Cupertino product showcases, hardware-grade clarity |
+| `oura` | [oura/DESIGN.md](oura/DESIGN.md) | Health, sleep, habit, and calm personal consumer mobile apps |
+| `raycast` | [raycast/DESIGN.md](raycast/DESIGN.md) | macOS utilities, command palettes (⌘K), launcher & productivity tools |
+
+## Precision Dark / Dev & Productivity
+
+| Brand | Spec | Best Used For |
+|---|---|---|
+| `cursor` | [cursor/DESIGN.md](cursor/DESIGN.md) | AI IDE, code copilots, minimal dark toolbars and inspector panels |
+| `linear.app` | [linear.app/DESIGN.md](linear.app/DESIGN.md) | SaaS workspaces, issue trackers, keyboard-first dark precision UI |
+| `resend` | [resend/DESIGN.md](resend/DESIGN.md) | API dashboards, developer logs, transactional tools & minimalist docs |
+| `supabase` | [supabase/DESIGN.md](supabase/DESIGN.md) | Backend/database consoles, table inspectors, SQL & auth dashboards |
+| `superhuman` | [superhuman/DESIGN.md](superhuman/DESIGN.md) | Inbox, triage workflows, ultra-fast keyboard-driven list/detail views |
+| `vercel` | [vercel/DESIGN.md](vercel/DESIGN.md) | Developer consoles, deployment platforms, monochrome Geist structural grids |
+
+## Calm Light / Editorial & Finance
+
+| Brand | Spec | Best Used For |
+|---|---|---|
+| `cal` | [cal/DESIGN.md](cal/DESIGN.md) | Booking, calendar, scheduling flows, clean monochrome card forms |
+| `claude` | [claude/DESIGN.md](claude/DESIGN.md) | AI chat & writing interfaces, warm editorial surfaces, high readability |
+| `mercury` | [mercury/DESIGN.md](mercury/DESIGN.md) | Fintech, business banking, treasury tables, restrained trust UI |
+| `mintlify` | [mintlify/DESIGN.md](mintlify/DESIGN.md) | Technical documentation, knowledge bases, clean 3-column docs portals |
+| `notion` | [notion/DESIGN.md](notion/DESIGN.md) | Notes, documents, block editors, calm knowledge workspaces |
+| `stripe` | [stripe/DESIGN.md](stripe/DESIGN.md) | Billing, checkout, fintech dashboards, crisp structured metrics |
+| `wise` | [wise/DESIGN.md](wise/DESIGN.md) | Personal finance, currency/transfer clarity, accessible mobile/web flows |
+
+## Consumer & Commerce Clarity
+
+| Brand | Spec | Best Used For |
+|---|---|---|
+| `airbnb` | [airbnb/DESIGN.md](airbnb/DESIGN.md) | Booking marketplaces, clean photo-first cards, filter chips & sheets |
+| `figma` | [figma/DESIGN.md](figma/DESIGN.md) | Canvas tools, multi-pane editors, crisp inspector/toolbar hierarchy |
+| `revolut` | [revolut/DESIGN.md](revolut/DESIGN.md) | Mobile banking, clean bento summary tiles, iOS card sheets |
+| `shopify` | [shopify/DESIGN.md](shopify/DESIGN.md) | Merchant admin, order/inventory management, clean commerce storefronts |
