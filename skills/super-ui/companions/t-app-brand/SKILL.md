@@ -36,3 +36,13 @@ Pick the app's exact pillar from the 5 canonical T-App pillars — never mix two
 - **Web / Electron CSS Tokens:** `companions/t-app-brand/tokens.css` (set `data-t-pillar="finance|ai|system|business|media"` on `<html>`).
 - **SwiftUI Tokens:** `companions/t-app-brand/TAppBrandTokens.swift` (`TAppPillar`, `TAppBrand`, `TAppWordmark`).
 - **App Icon & Logo Pipeline (Companion in `super-visual`):** Run `super-visual`'s `scripts/generate-t-app-brand.mjs --new --id t-<slug> --name "T-<Name>" --pillar <pillar>` to generate matching Option 01 `.icns`, iOS `AppIcon`, `favicon.svg`, and Menu Bar template icons automatically.
+
+## 5. Mandatory 3-Surface Parity & macOS Menu Bar Standards
+
+Every T-App build or rebrand **must** synchronize all 3 icon surfaces:
+1. **Dock & Finder:** `AppIcon.icns` (and `macos-1024.png` / `NSApp.applicationIconImage` if loaded at runtime).
+2. **Menu Bar (`MenuBarTemplate.png` + `MenuBarTemplate@2x.png`):**
+   - Optical size **`18 × 18 pt`** (`mono-18.png` `@1x`, `mono-36.png` `@2x`), visual height **`~14–15 pt` (`~80–84%` fill)**, thin stroke **`~1.20 pt`** matching macOS system badges (`VI`, Control Center).
+   - Set `isTemplate = true` (and `.renderingMode(.template)` on SwiftUI `Image(nsImage:)`).
+   - **Never set `NSApp.appearance`** — forcing `NSApp.appearance` stamps `.aqua` onto `NSStatusBarWindow` and turns white template icons **solid black** on dark menu bars. Keep `NSApp.appearance = nil`, apply `appearance` only to app windows/popovers (skipping `"StatusBar"` windows), and set `statusItem.button?.appearance = nil; statusItem.button?.window?.appearance = nil`.
+3. **In-App Surfaces:** Sidebars, headers, About sheets, Popovers, HTML/React SVGs (`BrandLogo.tsx`, `Icons.tsx`, `dashboard.html`, `popover.html`).
