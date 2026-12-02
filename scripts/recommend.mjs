@@ -148,9 +148,18 @@ function recommend(catalog, opts) {
   if (/viet|tieng viet|ban hang|don hang|chi tieu|khach hang/.test(queryNorm)) {
     extraEngines.push("engines/dnd-uiux/vietnamese/viet-font-kit/SKILL.md");
   }
-  if (/\bt-app\b|\bt-[a-z0-9]+\b|\boption 1\b|\bcupertino liquid monolith\b/.test(queryNorm)) {
+  if (/\bt-app\b|\bt-[a-z0-9]+\b|\boption 0?1\b|\bcupertino liquid monolith\b/.test(queryNorm)) {
     extraEngines.push("companions/t-app-brand/SKILL.md");
   }
+
+  const readFirst = [
+    ...new Set([
+      "overrides/preferences.md",
+      primaryPreset.file,
+      ...(primaryPreset.companion ? [primaryPreset.companion] : []),
+      ...extraEngines,
+    ]),
+  ];
 
   return {
     query: opts.query,
@@ -175,12 +184,7 @@ function recommend(catalog, opts) {
     theme: resolvedTheme,
     glassMode: resolvedGlass,
     shellGuide,
-    readFirst: [
-      "overrides/preferences.md",
-      primaryPreset.file,
-      ...(primaryPreset.companion ? [primaryPreset.companion] : []),
-      ...extraEngines,
-    ],
+    readFirst,
     brandRefs: chosen.brandRefs,
     engineRefs: chosen.engineRefs,
     antiSlop: chosen.antiSlop,
@@ -244,6 +248,7 @@ function runSelfTest(catalog) {
     { query: "app chat ai web va ios", platform: "cross-platform", expect: "ai-chat-copilot" },
     { query: "developer console api logs", platform: "web", expect: "dev-tool-console" },
     { query: "T-Trading finance portfolio macos", platform: "macos", expect: "finance-banking-expense", expectReadFirst: "companions/t-app-brand/SKILL.md" },
+    { query: "Option 01 finance dashboard", platform: "macos", expect: "finance-banking-expense", expectReadFirst: "companions/t-app-brand/SKILL.md" },
   ];
 
   for (const p of probes) {
@@ -253,6 +258,9 @@ function runSelfTest(catalog) {
     }
     if (p.expectReadFirst && !out.readFirst.includes(p.expectReadFirst)) {
       errors.push(`Probe "${p.query}" missing readFirst "${p.expectReadFirst}"`);
+    }
+    if (new Set(out.readFirst).size !== out.readFirst.length) {
+      errors.push(`Probe "${p.query}" returned duplicate readFirst entries: ${out.readFirst.join(", ")}`);
     }
   }
 
@@ -281,11 +289,11 @@ function main() {
   }
 
   if (opts.list) {
-    console.log("=== Presets (6) ===");
+    console.log(`=== Presets (${Object.keys(catalog.presets).length}) ===`);
     for (const [id, p] of Object.entries(catalog.presets)) {
       console.log(`  - ${id.padEnd(24)} ${p.name} (${p.glassMode})`);
     }
-    console.log("\n=== Archetypes (16) ===");
+    console.log(`\n=== Archetypes (${catalog.archetypes.length}) ===`);
     for (const a of catalog.archetypes) {
       console.log(`  - ${a.id.padEnd(26)} -> ${a.primaryPreset} [${a.platforms.join(", ")}]`);
     }
