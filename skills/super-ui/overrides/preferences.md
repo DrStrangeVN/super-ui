@@ -27,3 +27,17 @@ This file is user-owned and **never overwritten** by `scripts/sync.mjs`. Read it
 
 - Before claiming UI work complete, verify both **Light and Dark** states (or target theme), **Mobile (`390px`) + Desktop (`1440px`)** for Web, and **Reduce Transparency** fallback on glass interfaces.
 - Run `impeccable` / `web-design-guidelines` / `swiftui-performance-audit` when finishing major surfaces.
+
+## 5. T-App Ecosystem Brand Inheritance (Option 01 — Cupertino Liquid Monolith)
+
+Every current and future `T-*` application **must** inherit **Option 01 — Cupertino Liquid Monolith** (`companions/t-app-brand/SKILL.md`, `tokens.css`, `TAppBrandTokens.swift`) automatically on top of its platform preset:
+
+- **Single Pillar Accent Rule (Max 1 Accent / App):**
+  - **Finance (`#10B981` Emerald Studio):** T-Trading, T-VNindex, T-Money, T-Tax
+  - **AI & Automation (`#0A84FF` Cupertino Blue):** T-Switch, T-Nexus, T-Agent, T-Data, T-Google Trial, T-Sheerid
+  - **Network & System (`#06B6D4` Signal Cyan):** T-VPN, T-Proxy, T-Tool, T-Go
+  - **Business & Office (`#F59E0B` Warm Amber):** T-CRM, T-Office, T-PDF, T-Mind, T-Task, T-Shopee
+  - **Media & Learning (`#F43F5E` Studio Coral):** T-Mix Studio, T-Sound, T-Event 3D, T-Studio, T-CapCut, T-Sub, T-English
+- **Neutral Chassis & Specular Rim:** Smoked Obsidian (`#141821` / `#151923 → #0E1118`) in Dark, Pearl Glass (`#EEF1F6` / `#FFFFFF → #E8ECF3`) in Light, `1px` top specular edge (`rgba(255,255,255,0.22)`), crisp Titanium Ink (`#F4F6FA`) / Carbon Ink (`#111827`).
+- **Wordmark Lockup:** Pillar dot (`6–8px`) + Bold **`T-`** + Medium product name (`SF Pro Display`), paired with `SF Mono` tabular telemetry.
+- **Icon Companion:** Invoke `super-visual` (`companions/t-app-brand/SKILL.md` / `scripts/generate-t-app-brand.mjs`) to generate matching Option 01 `.icns`, iOS `AppIcon`, `favicon.svg`, and Menu Bar template icons.

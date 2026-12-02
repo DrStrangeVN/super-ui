@@ -148,6 +148,9 @@ function recommend(catalog, opts) {
   if (/viet|tieng viet|ban hang|don hang|chi tieu|khach hang/.test(queryNorm)) {
     extraEngines.push("engines/dnd-uiux/vietnamese/viet-font-kit/SKILL.md");
   }
+  if (/\bt-app\b|\bt-[a-z0-9]+\b|\boption 1\b|\bcupertino liquid monolith\b/.test(queryNorm)) {
+    extraEngines.push("companions/t-app-brand/SKILL.md");
+  }
 
   return {
     query: opts.query,
@@ -240,12 +243,16 @@ function runSelfTest(catalog) {
     { query: "web saas dashboard quan ly don hang", platform: "web", expect: "crm-ops-dashboard" },
     { query: "app chat ai web va ios", platform: "cross-platform", expect: "ai-chat-copilot" },
     { query: "developer console api logs", platform: "web", expect: "dev-tool-console" },
+    { query: "T-Trading finance portfolio macos", platform: "macos", expect: "finance-banking-expense", expectReadFirst: "companions/t-app-brand/SKILL.md" },
   ];
 
   for (const p of probes) {
     const out = recommend(catalog, p);
     if (out.archetype.id !== p.expect) {
       errors.push(`Probe "${p.query}" expected "${p.expect}", got "${out.archetype.id}"`);
+    }
+    if (p.expectReadFirst && !out.readFirst.includes(p.expectReadFirst)) {
+      errors.push(`Probe "${p.query}" missing readFirst "${p.expectReadFirst}"`);
     }
   }
 

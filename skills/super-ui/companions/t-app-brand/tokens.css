@@ -1,0 +1,79 @@
+/* T-App Ecosystem Brand System — Option 01: Cupertino Liquid Monolith */
+/* Source of truth: super-visual/companions/t-app-brand/tokens/t-app-brand-tokens.css */
+
+:root {
+  /* Typography */
+  --t-font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+  --t-font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Neutral Chassis — Dark (Default Machined Smoked Obsidian) */
+  --t-obsidian: #141821;
+  --t-chassis-top: #151923;
+  --t-chassis-bottom: #0E1118;
+  --t-surface-glass: rgba(20, 24, 33, 0.76);
+  --t-surface-lens: rgba(255, 255, 255, 0.055);
+  --t-surface-lens-hover: rgba(255, 255, 255, 0.085);
+  --t-border-hairline: rgba(255, 255, 255, 0.11);
+  --t-border-specular: rgba(255, 255, 255, 0.22);
+  --t-ink-primary: #F4F6FA;
+  --t-ink-secondary: #A0A8B8;
+  --t-ink-muted: #6C7587;
+
+  /* 5 Pillar Accents (strictly 1 accent per T-App) */
+  --t-pillar-finance: #10B981;
+  --t-pillar-ai: #0A84FF;
+  --t-pillar-system: #06B6D4;
+  --t-pillar-business: #F59E0B;
+  --t-pillar-media: #F43F5E;
+
+  /* Default active accent (override via data-t-pillar on <html>) */
+  --t-accent: var(--t-pillar-ai);
+
+  /* Motion & Geometry */
+  --t-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-radius-window: 18px;
+  --t-radius-card: 16px;
+  --t-radius-control: 10px;
+}
+
+[data-t-pillar="finance"]  { --t-accent: var(--t-pillar-finance); }
+[data-t-pillar="ai"]       { --t-accent: var(--t-pillar-ai); }
+[data-t-pillar="system"]   { --t-accent: var(--t-pillar-system); }
+[data-t-pillar="business"] { --t-accent: var(--t-pillar-business); }
+[data-t-pillar="media"]    { --t-accent: var(--t-pillar-media); }
+
+[data-theme="light"],
+html[data-surface="light"] {
+  --t-obsidian: #EEF1F6;
+  --t-chassis-top: #FFFFFF;
+  --t-chassis-bottom: #E8ECF3;
+  --t-surface-glass: rgba(255, 255, 255, 0.78);
+  --t-surface-lens: rgba(255, 255, 255, 0.65);
+  --t-surface-lens-hover: rgba(15, 23, 42, 0.06);
+  --t-border-hairline: rgba(15, 23, 42, 0.09);
+  --t-border-specular: rgba(255, 255, 255, 0.90);
+  --t-ink-primary: #111827;
+  --t-ink-secondary: #475569;
+  --t-ink-muted: #64748B;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --t-surface-glass: #141821;
+    --t-surface-lens: #1B202C;
+  }
+  [data-theme="light"],
+  html[data-surface="light"] {
+    --t-surface-glass: #FFFFFF;
+    --t-surface-lens: #F3F5F9;
+  }
+}
+
+.t-wordmark {
+  font-family: var(--t-font-sans);
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+.t-wordmark-prefix { font-weight: 700; }
+.t-wordmark-name   { font-weight: 500; }
+.t-telemetry       { font-family: var(--t-font-mono); font-variant-numeric: tabular-nums; }

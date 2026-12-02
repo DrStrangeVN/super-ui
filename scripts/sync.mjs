@@ -605,6 +605,9 @@ function validateRepo(manifest) {
     "apple-liquid-glass/SKILL.md",
     "tahoe-minimal-glass/SKILL.md",
     "cross-platform-parity/SKILL.md",
+    "t-app-brand/SKILL.md",
+    "t-app-brand/tokens.css",
+    "t-app-brand/TAppBrandTokens.swift",
   ];
   for (const rel of companions) {
     const p = path.join(skillRoot, "companions", rel);
@@ -717,7 +720,7 @@ function validateRepo(manifest) {
   }
   const count = Object.keys(manifest.engines).length;
   console.log(
-    `Validation passed: core SKILL.md, overrides, 5 companions, 6 presets, recommender catalog, lockfile, and all ${count} engines verified.`
+    `Validation passed: core SKILL.md, overrides, 6 companions, 6 presets, recommender catalog, lockfile, and all ${count} engines verified.`
   );
 }
 

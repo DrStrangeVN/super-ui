@@ -48,7 +48,10 @@ for rel in \
   "presets/minimal-bento-showcase.md" \
   "apple-liquid-glass/SKILL.md" \
   "tahoe-minimal-glass/SKILL.md" \
-  "cross-platform-parity/SKILL.md"; do
+  "cross-platform-parity/SKILL.md" \
+  "t-app-brand/SKILL.md" \
+  "t-app-brand/tokens.css" \
+  "t-app-brand/TAppBrandTokens.swift"; do
   if [ -f "$REPO_DIR/skills/super-ui/companions/$rel" ]; then
     echo "[OK]      companions/$rel"
   else
