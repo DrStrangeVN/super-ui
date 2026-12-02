@@ -120,6 +120,26 @@ const DESIGN_MD_FAMILIES = {
     family: "Consumer & Commerce Clarity",
     bestFor: "Merchant admin, order/inventory management, clean commerce storefronts",
   },
+  dji: {
+    family: "Apple & Native OS",
+    bestFor: "Hardware-grade dark/light product showcases, precision telemetry & media apps",
+  },
+  warp: {
+    family: "Precision Dark / Dev & Productivity",
+    bestFor: "Modern developer terminals, command palettes, crisp dark operational tools",
+  },
+  "opencode.ai": {
+    family: "Precision Dark / Dev & Productivity",
+    bestFor: "Minimal monochrome AI coding interfaces, agent logs & clean CLI-inspired web UI",
+  },
+  framer: {
+    family: "Consumer & Commerce Clarity",
+    bestFor: "Minimal editorial showcases, crisp typography grids & smooth layout transitions",
+  },
+  intercom: {
+    family: "Calm Light / Editorial & Finance",
+    bestFor: "Customer inbox, AI support copilots, calm conversational SaaS workspaces",
+  },
 };
 
 function run(cmd, args, cwd = ROOT) {
@@ -368,7 +388,7 @@ function generateDesignMdIndex(name, spec, destDir) {
     "",
     `Upstream: ${spec.repo}`,
     "",
-    "Only restrained, clean, non-gaudy brand systems are vendored here (20 curated brands across 4 aesthetic families). Load **1–2** matching `DESIGN.md` files recommended by `super-ui-recommend`.",
+    `Only restrained, clean, non-gaudy brand systems are vendored here (${entries.length} curated brands across 4 aesthetic families). Load **1–2** matching \`DESIGN.md\` files recommended by \`super-ui-recommend\`.`,
     "",
   ];
 

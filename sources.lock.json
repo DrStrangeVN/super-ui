@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T15:54:05.401Z",
+  "updatedAt": "2026-12-02T00:39:08.124Z",
   "engines": {
+    "anthropic-frontend": {
+      "type": "git",
+      "repo": "https://github.com/anthropics/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commitDate": "2026-12-01T18:11:23-05:00",
+      "fileCount": 5
+    },
+    "coss-ui": {
+      "type": "git",
+      "repo": "https://github.com/cosscom/ui.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "106c20b698cad8f7a3f549fd55747a641c8cfd40",
+      "commitDate": "2026-11-26T16:42:33+01:00",
+      "fileCount": 65
+    },
     "design-md": {
       "type": "git",
       "repo": "https://github.com/VoltAgent/awesome-design-md.git",
@@ -10,7 +30,7 @@
       "branch": "main",
       "sha": "fcc70284932276d085f01ef9f83edde90b1258cb",
       "commitDate": "2026-10-28T18:45:37+03:00",
-      "fileCount": 41
+      "fileCount": 51
     },
     "dimillian-swiftui": {
       "type": "git",
@@ -32,6 +52,16 @@
       "commitDate": "2026-11-30T12:45:19+07:00",
       "fileCount": 173
     },
+    "ecc-ui-pack": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commitDate": "2026-11-19T20:13:45-05:00",
+      "fileCount": 7
+    },
     "emil-design": {
       "type": "git",
       "repo": "https://github.com/emilkowalski/skills.git",
@@ -41,6 +71,16 @@
       "sha": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "commitDate": "2026-11-29T18:58:00+01:00",
       "fileCount": 30
+    },
+    "expo-ui": {
+      "type": "git",
+      "repo": "https://github.com/expo/skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+      "commitDate": "2026-12-01T15:45:47+01:00",
+      "fileCount": 32
     },
     "hig-agent-skills": {
       "type": "git",
@@ -58,8 +98,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "be9e2608003a9eb5248ce021c92789c014fd3360",
-      "commitDate": "2026-12-01T17:34:11+05:00",
+      "sha": "9aa25c2e400c39d5644d4d17d9323de450141de1",
+      "commitDate": "2026-12-02T00:24:29+01:00",
       "fileCount": 63
     },
     "interface-design": {
@@ -71,6 +111,36 @@
       "sha": "2f9be3206855bcb2d1d0af262c8bae25cba6658d",
       "commitDate": "2026-06-20T13:32:44+02:00",
       "fileCount": 2
+    },
+    "jakub-design": {
+      "type": "git",
+      "repo": "https://github.com/jakubkrehel/skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "commitDate": "2026-11-18T23:11:30-05:00",
+      "fileCount": 62
+    },
+    "liquid-glass-apple": {
+      "type": "git",
+      "repo": "https://github.com/haider-nawaz/liquid-glass-skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "2c1b2789c30dc2c9208f3b9a3811d42480714577",
+      "commitDate": "2026-02-14T15:19:16+05:00",
+      "fileCount": 6
+    },
+    "oxfords": {
+      "type": "git",
+      "repo": "https://github.com/arhamhi/oxfords.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "8c07eaf15504a99a849c67972a69661ca7aeb380",
+      "commitDate": "2026-11-05T20:16:46+05:00",
+      "fileCount": 35
     },
     "shadcn": {
       "type": "git",
@@ -102,6 +172,16 @@
       "commitDate": "2026-11-06T08:39:42Z",
       "fileCount": 49
     },
+    "swiftui-pro-twostraws": {
+      "type": "git",
+      "repo": "https://github.com/twostraws/SwiftUI-Agent-Skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "commitDate": "2026-10-26T16:53:18Z",
+      "fileCount": 15
+    },
     "taste-skill": {
       "type": "git",
       "repo": "https://github.com/Leonxlnx/taste-skill.git",
@@ -117,7 +197,7 @@
       "repo": "local://agents/skills/ui-ux",
       "license": "MIT",
       "entrySkill": "SKILL.md",
-      "version": "local-2026-12-01",
+      "version": "local-2026-12-02",
       "fileCount": 53
     },
     "ui-ux-pro-max": {
@@ -126,9 +206,19 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
-      "commitDate": "2026-12-01T20:09:23+07:00",
-      "fileCount": 210
+      "sha": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
+      "commitDate": "2026-12-02T05:06:45+07:00",
+      "fileCount": 212
+    },
+    "userinterface-wiki": {
+      "type": "git",
+      "repo": "https://github.com/raphaelsalaja/userinterface-wiki.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "256a954080c8bcf1b1ceb1e2a4079d1f24cf593a",
+      "commitDate": "2026-03-17T17:35:29Z",
+      "fileCount": 157
     },
     "vercel-ui": {
       "type": "git",
@@ -139,6 +229,16 @@
       "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "commitDate": "2026-11-20T11:19:46-08:00",
       "fileCount": 68
+    },
+    "wshobson-ui": {
+      "type": "git",
+      "repo": "https://github.com/wshobson/agents.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "c96b5f6552dba32e4492307493ee613581430715",
+      "commitDate": "2026-11-24T09:32:25-05:00",
+      "fileCount": 28
     }
   },
   "trackedRuntimes": {
@@ -148,17 +248,47 @@
       "role": "Unstyled accessible React primitives (Radix successor)",
       "sha": "ecd391a1e65ed44f4dc837ae8d5ddba03fb08601"
     },
+    "coss-ui": {
+      "repo": "https://github.com/cosscom/ui.git",
+      "branch": "main",
+      "role": "Cal.com official Base UI + Tailwind design system",
+      "sha": "106c20b698cad8f7a3f549fd55747a641c8cfd40"
+    },
+    "kibo-ui": {
+      "repo": "https://github.com/shadcnblocks/kibo.git",
+      "branch": "main",
+      "role": "Composable accessible UI blocks built on shadcn/ui",
+      "sha": "3d63cdb15b79d972e3dc38a10997987672f9b263"
+    },
+    "liquid-glass-react": {
+      "repo": "https://github.com/rdev/liquid-glass-react.git",
+      "branch": "master",
+      "role": "Apple Liquid Glass optical refraction reference for React",
+      "sha": "ac48eab18d1f7f444ae30002d240cae29c863a21"
+    },
     "lucide": {
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "3eed6ae68ecea9ca3534f7ada9833ff9b00cd01a"
+      "sha": "7541cdc742308767a270f9e3741d2f9d2a0661da"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
       "branch": "main",
       "role": "Spring-physics & gesture animation runtime for React/Web",
       "sha": "6390e6d2ddde40128258aaa0499587505f008f1e"
+    },
+    "motion-primitives": {
+      "repo": "https://github.com/ibelick/motion-primitives.git",
+      "branch": "main",
+      "role": "Minimalist animated React/Tailwind primitives",
+      "sha": "120f64f6ca60348e251f929e9c81f11ccbe45eda"
+    },
+    "prompt-kit": {
+      "repo": "https://github.com/ibelick/prompt-kit.git",
+      "branch": "main",
+      "role": "Clean accessible UI blocks for AI chat interfaces",
+      "sha": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a"
     },
     "radix-primitives": {
       "repo": "https://github.com/radix-ui/primitives.git",
@@ -183,6 +313,12 @@
       "branch": "main",
       "role": "Utility-first CSS engine & v4 design token compiler",
       "sha": "f95406ebb8d9c53d377e0ebb5467c318704c93cf"
+    },
+    "tremor": {
+      "repo": "https://github.com/tremorlabs/tremor.git",
+      "branch": "main",
+      "role": "Clean Tailwind/React dashboard metrics and chart primitives",
+      "sha": "ca4d588f47820ff3d514d37fa4ee08a4222dec11"
     },
     "vaul": {
       "repo": "https://github.com/emilkowalski/vaul.git",

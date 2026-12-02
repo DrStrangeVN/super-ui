@@ -3,51 +3,35 @@
   "lockFile": "sources.lock.json",
   "watchFile": "UPSTREAM-WATCH.md",
   "engines": {
-    "emil-design": {
+    "anthropic-frontend": {
       "type": "git",
-      "repo": "https://github.com/emilkowalski/skills.git",
+      "repo": "https://github.com/anthropics/skills.git",
       "branch": "main",
-      "license": "MIT",
-      "sparsePaths": ["skills"],
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "skills/frontend-design",
+        "skills/brand-guidelines"
+      ],
       "copies": [
         { "from": "skills", "to": "." }
       ],
       "generateIndex": true,
       "entrySkill": "INDEX.md"
     },
-    "impeccable": {
+    "coss-ui": {
       "type": "git",
-      "repo": "https://github.com/pbakaus/impeccable.git",
-      "branch": "main",
-      "license": "Apache-2.0",
-      "sparsePaths": ["plugin/skills/impeccable"],
-      "copies": [
-        { "from": "plugin/skills/impeccable", "to": "." }
-      ],
-      "entrySkill": "SKILL.md"
-    },
-    "interface-design": {
-      "type": "git",
-      "repo": "https://github.com/Dammyjay93/interface-design.git",
+      "repo": "https://github.com/cosscom/ui.git",
       "branch": "main",
       "license": "MIT",
-      "sparsePaths": [".claude/skills/interface-design"],
-      "copies": [
-        { "from": ".claude/skills/interface-design", "to": "." }
+      "sparsePaths": [
+        "apps/ui/skills/coss",
+        "apps/ui/skills/coss-particles"
       ],
-      "entrySkill": "SKILL.md"
-    },
-    "taste-skill": {
-      "type": "git",
-      "repo": "https://github.com/Leonxlnx/taste-skill.git",
-      "branch": "main",
-      "license": "MIT",
-      "sparsePaths": ["skills/taste-skill"],
-      "excludeDirs": ["assets"],
       "copies": [
-        { "from": "skills/taste-skill", "to": "." }
+        { "from": "apps/ui/skills", "to": "." }
       ],
-      "entrySkill": "SKILL.md"
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
     },
     "design-md": {
       "type": "git",
@@ -74,24 +58,18 @@
         "design-md/revolut",
         "design-md/airbnb",
         "design-md/oura",
-        "design-md/shopify"
+        "design-md/shopify",
+        "design-md/dji",
+        "design-md/warp",
+        "design-md/opencode.ai",
+        "design-md/framer",
+        "design-md/intercom"
       ],
       "copies": [
         { "from": "design-md", "to": "." }
       ],
       "generateDesignMdIndex": true,
       "entrySkill": "INDEX.md"
-    },
-    "hig-agent-skills": {
-      "type": "git",
-      "repo": "https://github.com/justinwetch/HIGAgentSkills.git",
-      "branch": "main",
-      "license": "MIT",
-      "excludeDirs": [".git", ".github", "tests", "sources"],
-      "copies": [
-        { "from": ".", "to": "." }
-      ],
-      "entrySkill": "SKILL.md"
     },
     "dimillian-swiftui": {
       "type": "git",
@@ -111,91 +89,6 @@
         { "from": "swiftui-view-refactor", "to": "swiftui-view-refactor" },
         { "from": "swiftui-performance-audit", "to": "swiftui-performance-audit" },
         { "from": "macos-menubar-tuist-app", "to": "macos-menubar-tuist-app" }
-      ],
-      "generateIndex": true,
-      "entrySkill": "INDEX.md"
-    },
-    "swiftui-expert": {
-      "type": "git",
-      "repo": "https://github.com/AvdLee/SwiftUI-Agent-Skill.git",
-      "branch": "main",
-      "license": "MIT",
-      "sparsePaths": ["skills/swiftui-expert-skill"],
-      "copies": [
-        { "from": "skills/swiftui-expert-skill", "to": "." }
-      ],
-      "entrySkill": "SKILL.md"
-    },
-    "swift-ios-ui": {
-      "type": "git",
-      "repo": "https://github.com/dpearson2699/swift-ios-skills.git",
-      "branch": "main",
-      "license": "NOASSERTION",
-      "sparsePaths": [
-        "skills/swiftui-liquid-glass",
-        "skills/swiftui-layout-components",
-        "skills/swiftui-navigation",
-        "skills/swiftui-animation",
-        "skills/swiftui-gestures",
-        "skills/swiftui-patterns",
-        "skills/swiftui-performance",
-        "skills/ios-accessibility",
-        "skills/ios-localization",
-        "skills/widgetkit",
-        "skills/tipkit"
-      ],
-      "copies": [
-        { "from": "skills", "to": "." }
-      ],
-      "generateIndex": true,
-      "entrySkill": "INDEX.md"
-    },
-    "vercel-ui": {
-      "type": "git",
-      "repo": "https://github.com/vercel-labs/agent-skills.git",
-      "branch": "main",
-      "license": "NOASSERTION",
-      "sparsePaths": [
-        "skills/web-design-guidelines",
-        "skills/composition-patterns",
-        "skills/react-view-transitions",
-        "skills/react-native-skills"
-      ],
-      "copies": [
-        { "from": "skills", "to": "." }
-      ],
-      "generateIndex": true,
-      "entrySkill": "INDEX.md"
-    },
-    "shadcn": {
-      "type": "git",
-      "repo": "https://github.com/shadcn-ui/ui.git",
-      "branch": "main",
-      "license": "MIT",
-      "sparsePaths": [
-        "skills/shadcn",
-        "skills/migrate-radix-to-base"
-      ],
-      "copies": [
-        { "from": "skills", "to": "." }
-      ],
-      "generateIndex": true,
-      "entrySkill": "INDEX.md"
-    },
-    "ui-ux-pro-max": {
-      "type": "git",
-      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "branch": "main",
-      "license": "MIT",
-      "sparsePaths": [
-        ".claude/skills/ui-ux-pro-max",
-        ".claude/skills/design-system",
-        ".claude/skills/ui-styling"
-      ],
-      "copies": [
-        { "from": ".claude/skills/ui-ux-pro-max", "to": "ui-ux-pro-max" },
-        { "from": ".claude/skills/design-system", "to": "design-system" },
-        { "from": ".claude/skills/ui-styling", "to": "ui-styling" }
       ],
       "generateIndex": true,
       "entrySkill": "INDEX.md"
@@ -254,6 +147,206 @@
       "generateIndex": true,
       "entrySkill": "INDEX.md"
     },
+    "ecc-ui-pack": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/liquid-glass-design",
+        "skills/swiftui-patterns",
+        "skills/frontend-a11y",
+        "skills/loop-design-check",
+        "skills/dashboard-builder",
+        "skills/frontend-patterns"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "emil-design": {
+      "type": "git",
+      "repo": "https://github.com/emilkowalski/skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "expo-ui": {
+      "type": "git",
+      "repo": "https://github.com/expo/skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "plugins/expo/skills/expo-ui",
+        "plugins/expo/skills/expo-native-ui",
+        "plugins/expo/skills/expo-design-system",
+        "plugins/expo/skills/expo-animation",
+        "plugins/expo/skills/expo-web-to-native"
+      ],
+      "copies": [
+        { "from": "plugins/expo/skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "hig-agent-skills": {
+      "type": "git",
+      "repo": "https://github.com/justinwetch/HIGAgentSkills.git",
+      "branch": "main",
+      "license": "MIT",
+      "excludeDirs": [".git", ".github", "tests", "sources"],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "impeccable": {
+      "type": "git",
+      "repo": "https://github.com/pbakaus/impeccable.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["plugin/skills/impeccable"],
+      "copies": [
+        { "from": "plugin/skills/impeccable", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "interface-design": {
+      "type": "git",
+      "repo": "https://github.com/Dammyjay93/interface-design.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [".claude/skills/interface-design"],
+      "copies": [
+        { "from": ".claude/skills/interface-design", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "jakub-design": {
+      "type": "git",
+      "repo": "https://github.com/jakubkrehel/skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/better-interface",
+        "skills/better-layout",
+        "skills/better-colors",
+        "skills/better-motion",
+        "skills/better-typography",
+        "skills/better-accessibility",
+        "skills/better-ui",
+        "skills/better-writing",
+        "skills/interface-review",
+        "skills/build-design"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "liquid-glass-apple": {
+      "type": "git",
+      "repo": "https://github.com/haider-nawaz/liquid-glass-skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["plugins/liquid-glass/skills/liquid-glass"],
+      "copies": [
+        { "from": "plugins/liquid-glass/skills/liquid-glass", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "oxfords": {
+      "type": "git",
+      "repo": "https://github.com/arhamhi/oxfords.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/oxfords"],
+      "copies": [
+        { "from": "skills/oxfords", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "shadcn": {
+      "type": "git",
+      "repo": "https://github.com/shadcn-ui/ui.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/shadcn",
+        "skills/migrate-radix-to-base"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "swift-ios-ui": {
+      "type": "git",
+      "repo": "https://github.com/dpearson2699/swift-ios-skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "skills/swiftui-liquid-glass",
+        "skills/swiftui-layout-components",
+        "skills/swiftui-navigation",
+        "skills/swiftui-animation",
+        "skills/swiftui-gestures",
+        "skills/swiftui-patterns",
+        "skills/swiftui-performance",
+        "skills/ios-accessibility",
+        "skills/ios-localization",
+        "skills/widgetkit",
+        "skills/tipkit"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "swiftui-expert": {
+      "type": "git",
+      "repo": "https://github.com/AvdLee/SwiftUI-Agent-Skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/swiftui-expert-skill"],
+      "copies": [
+        { "from": "skills/swiftui-expert-skill", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "swiftui-pro-twostraws": {
+      "type": "git",
+      "repo": "https://github.com/twostraws/SwiftUI-Agent-Skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["swiftui-pro"],
+      "copies": [
+        { "from": "swiftui-pro", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "taste-skill": {
+      "type": "git",
+      "repo": "https://github.com/Leonxlnx/taste-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/taste-skill"],
+      "excludeDirs": ["assets"],
+      "copies": [
+        { "from": "skills/taste-skill", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
     "ui-ux-local": {
       "type": "local",
       "localPath": "~/.agents/skills/ui-ux",
@@ -263,6 +356,78 @@
         { "from": ".", "to": "." }
       ],
       "entrySkill": "SKILL.md"
+    },
+    "ui-ux-pro-max": {
+      "type": "git",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        ".claude/skills/ui-ux-pro-max",
+        ".claude/skills/design-system",
+        ".claude/skills/ui-styling"
+      ],
+      "copies": [
+        { "from": ".claude/skills/ui-ux-pro-max", "to": "ui-ux-pro-max" },
+        { "from": ".claude/skills/design-system", "to": "design-system" },
+        { "from": ".claude/skills/ui-styling", "to": "ui-styling" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "userinterface-wiki": {
+      "type": "git",
+      "repo": "https://github.com/raphaelsalaja/userinterface-wiki.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "vercel-ui": {
+      "type": "git",
+      "repo": "https://github.com/vercel-labs/agent-skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "skills/web-design-guidelines",
+        "skills/composition-patterns",
+        "skills/react-view-transitions",
+        "skills/react-native-skills"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "wshobson-ui": {
+      "type": "git",
+      "repo": "https://github.com/wshobson/agents.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "plugins/ui-design/skills/mobile-ios-design",
+        "plugins/ui-design/skills/design-system-patterns",
+        "plugins/ui-design/skills/interaction-design",
+        "plugins/ui-design/skills/responsive-design",
+        "plugins/ui-design/skills/visual-design-foundations",
+        "plugins/accessibility-compliance/skills/wcag-audit-patterns",
+        "plugins/frontend-mobile-development/skills/tailwind-design-system"
+      ],
+      "copies": [
+        { "from": "plugins/ui-design/skills/mobile-ios-design", "to": "mobile-ios-design" },
+        { "from": "plugins/ui-design/skills/design-system-patterns", "to": "design-system-patterns" },
+        { "from": "plugins/ui-design/skills/interaction-design", "to": "interaction-design" },
+        { "from": "plugins/ui-design/skills/responsive-design", "to": "responsive-design" },
+        { "from": "plugins/ui-design/skills/visual-design-foundations", "to": "visual-design-foundations" },
+        { "from": "plugins/accessibility-compliance/skills/wcag-audit-patterns", "to": "wcag-audit-patterns" },
+        { "from": "plugins/frontend-mobile-development/skills/tailwind-design-system", "to": "tailwind-design-system" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
     }
   },
   "trackedRuntimes": {
@@ -286,6 +451,11 @@
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture"
     },
+    "coss-ui": {
+      "repo": "https://github.com/cosscom/ui.git",
+      "branch": "main",
+      "role": "Cal.com official Base UI + Tailwind design system"
+    },
     "web-interface-guidelines": {
       "repo": "https://github.com/vercel-labs/web-interface-guidelines.git",
       "branch": "main",
@@ -295,6 +465,31 @@
       "repo": "https://github.com/motiondivision/motion.git",
       "branch": "main",
       "role": "Spring-physics & gesture animation runtime for React/Web"
+    },
+    "motion-primitives": {
+      "repo": "https://github.com/ibelick/motion-primitives.git",
+      "branch": "main",
+      "role": "Minimalist animated React/Tailwind primitives"
+    },
+    "prompt-kit": {
+      "repo": "https://github.com/ibelick/prompt-kit.git",
+      "branch": "main",
+      "role": "Clean accessible UI blocks for AI chat interfaces"
+    },
+    "liquid-glass-react": {
+      "repo": "https://github.com/rdev/liquid-glass-react.git",
+      "branch": "master",
+      "role": "Apple Liquid Glass optical refraction reference for React"
+    },
+    "kibo-ui": {
+      "repo": "https://github.com/shadcnblocks/kibo.git",
+      "branch": "main",
+      "role": "Composable accessible UI blocks built on shadcn/ui"
+    },
+    "tremor": {
+      "repo": "https://github.com/tremorlabs/tremor.git",
+      "branch": "main",
+      "role": "Clean Tailwind/React dashboard metrics and chart primitives"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",

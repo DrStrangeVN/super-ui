@@ -109,6 +109,7 @@
       ],
       "engineRefs": [
         "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/liquid-glass-apple/SKILL.md",
         "engines/swift-ios-ui/swiftui-liquid-glass/SKILL.md",
         "engines/emil-design/apple-design/SKILL.md"
       ],
@@ -140,7 +141,8 @@
       ],
       "engineRefs": [
         "engines/dimillian-swiftui/macos-menubar-tuist-app/SKILL.md",
-        "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/liquid-glass-apple/SKILL.md",
+        "engines/swiftui-pro-twostraws/SKILL.md",
         "engines/hig-agent-skills/SKILL.md"
       ],
       "antiSlop": [
@@ -171,6 +173,7 @@
       ],
       "engineRefs": [
         "engines/interface-design/SKILL.md",
+        "engines/coss-ui/coss/SKILL.md",
         "engines/vercel-ui/web-design-guidelines/SKILL.md",
         "engines/shadcn/shadcn/SKILL.md"
       ],
@@ -231,13 +234,15 @@
       "brandRefs": [
         "engines/design-md/vercel/DESIGN.md",
         "engines/design-md/linear.app/DESIGN.md",
-        "engines/design-md/supabase/DESIGN.md",
-        "engines/design-md/resend/DESIGN.md"
+        "engines/design-md/warp/DESIGN.md",
+        "engines/design-md/opencode.ai/DESIGN.md",
+        "engines/design-md/supabase/DESIGN.md"
       ],
       "engineRefs": [
         "engines/interface-design/SKILL.md",
-        "engines/vercel-ui/web-design-guidelines/SKILL.md",
-        "engines/emil-design/emil-design-eng/SKILL.md"
+        "engines/jakub-design/better-interface/SKILL.md",
+        "engines/userinterface-wiki/SKILL.md",
+        "engines/vercel-ui/web-design-guidelines/SKILL.md"
       ],
       "antiSlop": [
         "Zero neon cyberpunk glow on code blocks or status indicators",
@@ -263,6 +268,7 @@
       "brandRefs": [
         "engines/design-md/claude/DESIGN.md",
         "engines/design-md/cursor/DESIGN.md",
+        "engines/design-md/intercom/DESIGN.md",
         "engines/design-md/raycast/DESIGN.md"
       ],
       "engineRefs": [
@@ -328,9 +334,10 @@
         "engines/design-md/oura/DESIGN.md"
       ],
       "engineRefs": [
-        "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
-        "engines/swift-ios-ui/swiftui-navigation/SKILL.md",
-        "engines/swiftui-expert/SKILL.md"
+        "engines/swiftui-pro-twostraws/SKILL.md",
+        "engines/liquid-glass-apple/SKILL.md",
+        "engines/wshobson-ui/mobile-ios-design/SKILL.md",
+        "engines/swift-ios-ui/swiftui-navigation/SKILL.md"
       ],
       "antiSlop": [
         "Never build custom non-native bottom bars that ignore home-indicator safe area",
@@ -450,9 +457,9 @@
         "engines/design-md/airbnb/DESIGN.md"
       ],
       "engineRefs": [
+        "engines/coss-ui/coss/SKILL.md",
         "engines/dnd-uiux/ux-patterns/form-design/SKILL.md",
-        "engines/emil-design/emil-design-eng/SKILL.md",
-        "engines/shadcn/shadcn/SKILL.md"
+        "engines/emil-design/emil-design-eng/SKILL.md"
       ],
       "antiSlop": [
         "Timezone detection must be explicit and editable inline",
@@ -508,10 +515,12 @@
       },
       "brandRefs": [
         "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/dji/DESIGN.md",
         "engines/design-md/figma/DESIGN.md"
       ],
       "engineRefs": [
         "engines/dimillian-swiftui/swiftui-liquid-glass/SKILL.md",
+        "engines/userinterface-wiki/SKILL.md",
         "engines/emil-design/gestures/SKILL.md",
         "engines/swift-ios-ui/swiftui-animation/SKILL.md"
       ],
@@ -538,13 +547,15 @@
       },
       "brandRefs": [
         "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/framer/DESIGN.md",
         "engines/design-md/vercel/DESIGN.md",
         "engines/design-md/linear.app/DESIGN.md"
       ],
       "engineRefs": [
         "engines/taste-skill/SKILL.md",
-        "engines/impeccable/SKILL.md",
-        "engines/emil-design/animate/SKILL.md"
+        "engines/jakub-design/better-interface/SKILL.md",
+        "engines/oxfords/SKILL.md",
+        "engines/impeccable/SKILL.md"
       ],
       "antiSlop": [
         "Ban generic AI purple/cyan gradient hero text, glowing orbs, and floating 3D blobs",
@@ -573,6 +584,7 @@
         "engines/design-md/apple/DESIGN.md"
       ],
       "engineRefs": [
+        "engines/oxfords/SKILL.md",
         "engines/dnd-uiux/ux-patterns/form-design/SKILL.md",
         "engines/dnd-uiux/ux-patterns/onboarding-design/SKILL.md",
         "engines/dnd-uiux/ux-patterns/error-handling-ux/SKILL.md"

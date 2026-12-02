@@ -6,7 +6,7 @@ Unified minimalist UI/UX skill hub, design-system vault, and feature-to-UI recom
 
 ```text
 super-ui/
-├── sources.json                          # 14 curated upstream/local engines + 9 tracked UI runtimes
+├── sources.json                          # 24 curated upstream/local engines + 15 tracked UI runtimes
 ├── sources.lock.json                     # Deterministic locked commits, versions & file counts
 ├── UPSTREAM-WATCH.md                     # Auto-generated upstream status table (engines + runtime SHAs)
 ├── skills/super-ui/
@@ -43,18 +43,18 @@ super-ui/
 | `cupertino-native-ios` | Native iOS 26 `TabView` + grouped inset cards + Dynamic Type | iPhone/iPad consumer utilities, health, habits | Native iOS 26 bars |
 | `minimal-bento-showcase` | Monochrome neutral grid + asymmetric Bento tiles | Product launches, SaaS marketing, minimal storefronts | Sticky pill nav only |
 
-## 8-Lane Coverage
+## 8-Lane Coverage (24 Engines · 25 Brand Specs · 15 Tracked Runtimes)
 
 | Lane | Engines / Companions | Focus |
 |---|---|---|
-| **1** | `apple-liquid-glass`, `tahoe-minimal-glass` | True translucent Liquid Glass & Tahoe 26 Chrome-Only Inset architecture |
+| **1** | `apple-liquid-glass`, `tahoe-minimal-glass`, `liquid-glass-apple`, `ecc-ui-pack` | True translucent Liquid Glass, Tahoe 26 Chrome-Only Inset, iOS/macOS 26 `.glassEffect()` |
 | **2** | `recommender`, `presets` | Feature-to-UI recommendation across 16 product archetypes & 6 clean presets |
-| **3** | `hig-agent-skills`, `dimillian-swiftui`, `swiftui-expert`, `swift-ios-ui` | iOS 26 & macOS SwiftUI Liquid Glass, HIG, navigation, MenuBarExtra, performance |
-| **4** | `interface-design`, `vercel-ui`, `shadcn`, `ui-ux-local` | Web/SaaS design engineering, Base UI / shadcn, Vercel Web Guidelines |
-| **5** | `emil-design`, `taste-skill`, `impeccable` | Spring motion polish, micro-interactions, editorial taste, anti-slop auditing |
-| **6** | `design-md` | 20 curated minimalist brand `DESIGN.md` specs (Apple, Linear, Vercel, Stripe, Claude, Raycast, Notion, etc.) |
+| **3** | `hig-agent-skills`, `dimillian-swiftui`, `swiftui-expert`, `swiftui-pro-twostraws`, `swift-ios-ui`, `expo-ui`, `wshobson-ui` | iOS 26 & macOS SwiftUI Pro, HIG, navigation, MenuBarExtra, Expo native UI |
+| **4** | `interface-design`, `coss-ui`, `vercel-ui`, `shadcn`, `wshobson-ui`, `anthropic-frontend`, `ui-ux-local` | Web/SaaS design engineering, Cal.com `coss-ui` (Base UI), shadcn, Vercel Web Guidelines |
+| **5** | `emil-design`, `jakub-design`, `userinterface-wiki`, `oxfords`, `taste-skill`, `impeccable` | Emil Kowalski & Jakub Krehel craft, `userinterface-wiki`, `oxfords` slop checker, anti-slop polish |
+| **6** | `design-md` | 25 curated minimalist brand `DESIGN.md` specs (Apple, Linear, Vercel, Warp, DJI, Intercom, Framer, Stripe, Claude, Raycast, Notion, etc.) |
 | **7** | `dnd-uiux`, `ui-ux-pro-max` | Vietnamese typography/diacritics (`viet-font-kit`), forms, dashboards, BM25 search |
-| **8** | `cross-platform-parity`, `dnd-uiux/audit-craft` | iOS <-> macOS <-> Web 1:1 parity & Light/Dark/Reduce-Transparency QA |
+| **8** | `cross-platform-parity`, `ecc-ui-pack`, `wshobson-ui`, `dnd-uiux/audit-craft` | iOS <-> macOS <-> Web 1:1 parity, `loop-design-check`, WCAG & Light/Dark/Reduce-Transparency QA |
 
 ## Installation (macOS / Shared Agents)
 

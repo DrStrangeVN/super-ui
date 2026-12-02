@@ -24,30 +24,30 @@ One entry point for designing, building, and polishing **clean, restrained, func
 |---|---|---|---|---|
 | **VPN / Network / macOS Utility / Menu Bar** | `apple-liquid-glass` | Full (`0–100%` slider) | `apple`, `raycast` | Lane 1 + Lane 3 |
 | **SaaS / CRM / Orders / Admin Workspace** | `tahoe-inset-workspace` | Chrome-only (`13px` matte sheet) | `linear.app`, `stripe`, `shopify` | Lane 2 + Lane 4 |
-| **DevTools / API Console / Infra / Logs** | `linear-precision-dark` | `⌘K` palette only | `vercel`, `linear.app`, `supabase`, `resend` | Lane 4 + Lane 5 |
-| **AI Chat / Copilot / Docs / Notes / Booking** | `swiss-editorial-light` | Sticky header only | `claude`, `notion`, `mintlify`, `cal` | Lane 4 + Lane 7 |
+| **DevTools / API Console / Infra / Logs** | `linear-precision-dark` | `⌘K` palette only | `vercel`, `warp`, `opencode.ai`, `supabase` | Lane 4 + Lane 5 |
+| **AI Chat / Copilot / Docs / Notes / Booking** | `swiss-editorial-light` | Sticky header only | `claude`, `notion`, `mintlify`, `cal`, `intercom` | Lane 4 + Lane 7 |
 | **Finance / Banking / Expense Tracker** | `swiss-editorial-light` / `cupertino-native-ios` | Minimal / Native iOS 26 | `mercury`, `wise`, `revolut` | Lane 3 + Lane 7 |
 | **iOS Native Utility / Health / Habit** | `cupertino-native-ios` | Native iOS 26 `TabView` / bar | `apple`, `oura` | Lane 3 |
-| **Product Launch / Landing / Minimal Shop** | `minimal-bento-showcase` | Sticky pill nav only | `apple`, `vercel`, `airbnb` | Lane 5 + Lane 6 |
+| **Product Launch / Landing / Minimal Shop** | `minimal-bento-showcase` | Sticky pill nav only | `apple`, `framer`, `dji`, `vercel` | Lane 5 + Lane 6 |
 | **Cross-Platform (iOS + macOS + Web)** | Match feature + `cross-platform-parity` | Platform-native per surface | `apple`, `linear.app` | Lane 8 + Lane 3/4 |
 
 ## 8-Lane Auto-Routing Table
 
 | Lane | Scope & Intent | Entry File to Read | Notes |
 |---|---|---|---|
-| **1: Apple Liquid Glass & Tahoe Chrome** | True translucent T-VPN/Loon glass (`0–100%`), macOS Tahoe 26 chrome-only glass + matte inset sheet | `companions/apple-liquid-glass/SKILL.md` · `companions/tahoe-minimal-glass/SKILL.md` | Includes `swiftui-kit.swift`, `tokens.css`, `native-macos-host.md` |
+| **1: Apple Liquid Glass & Tahoe Chrome** | True translucent T-VPN/Loon glass (`0–100%`), Tahoe 26 chrome-only glass, iOS/macOS 26 `.glassEffect()` | `companions/apple-liquid-glass/SKILL.md` · `companions/tahoe-minimal-glass/SKILL.md` · `engines/liquid-glass-apple/SKILL.md` · `engines/ecc-ui-pack/liquid-glass-design/SKILL.md` | Includes `swiftui-kit.swift`, `tokens.css`, migration guide |
 | **2: Recommender & Minimalist Presets** | Feature-to-UI matching across 16 archetypes & 6 clean design presets | `companions/recommender/SKILL.md` · `companions/presets/INDEX.md` | Run `super-ui-recommend` first |
-| **3: iOS 26 & macOS SwiftUI Native** | Apple HIG, `.glassEffect()`, `GlassEffectContainer`, `NavigationStack`, `MenuBarExtra`, SwiftUI perf & refactor | `engines/hig-agent-skills/SKILL.md` · `engines/dimillian-swiftui/INDEX.md` · `engines/swiftui-expert/SKILL.md` · `engines/swift-ios-ui/INDEX.md` | Load only the specific sub-skill needed |
-| **4: Web App, SaaS & Component Craft** | Structural design engineering, shadcn/Base UI migration, Vercel Web Guidelines, React View Transitions | `engines/interface-design/SKILL.md` · `engines/vercel-ui/INDEX.md` · `engines/shadcn/INDEX.md` · `engines/ui-ux-local/SKILL.md` | Pair with `tahoe-inset-workspace` or `linear-precision-dark` |
-| **5: Taste, Motion & Micro-Interactions** | Emil Kowalski spring physics, `sonner`/`vaul` craft, editorial taste guardrails, anti-slop polish | `engines/emil-design/INDEX.md` · `engines/taste-skill/SKILL.md` · `engines/impeccable/SKILL.md` | Ban generic AI gradients & over-animation |
-| **6: Curated Brand `DESIGN.md` Vault** | 20 verified minimalist brand specs (Apple, Linear, Vercel, Stripe, Claude, Raycast, Notion, Mercury, Cal, etc.) | `engines/design-md/INDEX.md` | Flashy/neon brands excluded |
+| **3: iOS 26, macOS & Expo Native** | Apple HIG, SwiftUI Pro, `NavigationStack`, `MenuBarExtra`, Expo native UI | `engines/hig-agent-skills/SKILL.md` · `engines/dimillian-swiftui/INDEX.md` · `engines/swiftui-expert/SKILL.md` · `engines/swiftui-pro-twostraws/SKILL.md` · `engines/swift-ios-ui/INDEX.md` · `engines/expo-ui/INDEX.md` · `engines/wshobson-ui/mobile-ios-design/SKILL.md` | Load only the specific sub-skill needed |
+| **4: Web App, SaaS & Component Craft** | Design engineering, Cal.com `coss-ui` (Base UI), shadcn, Vercel Web Guidelines, Anthropic frontend | `engines/interface-design/SKILL.md` · `engines/coss-ui/INDEX.md` · `engines/vercel-ui/INDEX.md` · `engines/shadcn/INDEX.md` · `engines/wshobson-ui/INDEX.md` · `engines/anthropic-frontend/INDEX.md` · `engines/ui-ux-local/SKILL.md` | Pair with `tahoe-inset-workspace` or `linear-precision-dark` |
+| **5: Taste, Motion & Anti-Slop Polish** | Emil Kowalski & Jakub Krehel craft, `userinterface-wiki`, `oxfords` slop floor, `impeccable` | `engines/emil-design/INDEX.md` · `engines/jakub-design/INDEX.md` · `engines/userinterface-wiki/SKILL.md` · `engines/oxfords/SKILL.md` · `engines/taste-skill/SKILL.md` · `engines/impeccable/SKILL.md` | Ban generic AI gradients & over-animation |
+| **6: Curated Brand `DESIGN.md` Vault** | 25 verified minimalist brand specs (Apple, Linear, Vercel, Warp, DJI, Intercom, Framer, Stripe, Claude, Raycast, Notion, etc.) | `engines/design-md/INDEX.md` | Flashy/neon brands excluded |
 | **7: UX Patterns, Vietnamese & Pro-Max Search** | Vietnamese font/diacritic safety, forms, dashboards, onboarding, chatbot UX, `ui-ux-pro-max` BM25 search | `engines/dnd-uiux/INDEX.md` · `engines/ui-ux-pro-max/INDEX.md` | Use `vietnamese/*` for VN apps |
-| **8: Cross-Platform Parity & QA Audit** | 1:1 token/shell/hit-target parity across iOS + macOS + Web, accessibility & heuristic audit | `companions/cross-platform-parity/SKILL.md` · `engines/dnd-uiux/audit-craft/design-qa-checklist/SKILL.md` | Always verify Light/Dark + Reduce Transparency |
+| **8: Cross-Platform Parity & QA Audit** | iOS ↔ macOS ↔ Web parity, `loop-design-check`, WCAG audit, design QA | `companions/cross-platform-parity/SKILL.md` · `engines/ecc-ui-pack/loop-design-check/SKILL.md` · `engines/wshobson-ui/wcag-audit-patterns/SKILL.md` · `engines/dnd-uiux/audit-craft/design-qa-checklist/SKILL.md` | Verify Light/Dark + Reduce Transparency |
 
 ## Hybrid Chaining Patterns
 
-- **New App / Web from Feature Brief:** `super-ui-recommend` (Lane 2) → load 1 Preset + 1 Brand `DESIGN.md` (Lane 6) → build with Lane 3 (Apple) or Lane 4 (Web) → polish micro-motion with `emil-design` (Lane 5) → run `impeccable` + `design-qa-checklist` (Lane 8).
-- **Existing App Minimalist Makeover (Bỏ màu mè):** Read `overrides/preferences.md` + `engines/impeccable/SKILL.md` → strip gradients/glows/clutter → re-skin onto `tahoe-inset-workspace` or `apple-liquid-glass`.
+- **New App / Web from Feature Brief:** `super-ui-recommend` (Lane 2) → load 1 Preset + 1 Brand `DESIGN.md` (Lane 6) → build with Lane 3 (Apple) or Lane 4 (Web) → polish micro-motion with `emil-design` / `jakub-design` / `userinterface-wiki` (Lane 5) → run `loop-design-check` + `wcag-audit-patterns` (Lane 8).
+- **Existing App Minimalist Makeover (Bỏ màu mè):** Read `overrides/preferences.md` + `engines/oxfords/SKILL.md` + `engines/impeccable/SKILL.md` → strip gradients/glows/clutter → re-skin onto `tahoe-inset-workspace` or `apple-liquid-glass`.
 - **Unified iOS + macOS + Web Suite:** `companions/cross-platform-parity/SKILL.md` (Lane 8) + shared semantic CSS/Swift tokens from `companions/tahoe-minimal-glass/` or `companions/apple-liquid-glass/`.
 
 ## Maintenance & CLI
