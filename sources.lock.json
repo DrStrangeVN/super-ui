@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:00:57.898Z",
+  "updatedAt": "2026-12-06T12:49:14.725Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -148,8 +148,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "28ec0d7ad085fac9a03605318684cc8faa29917b",
-      "commitDate": "2026-12-05T13:29:34+04:00",
+      "sha": "e4734c7c1a09272e5fad0713cee2b35979eedad4",
+      "commitDate": "2026-12-06T12:30:16+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -300,7 +300,7 @@
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "28ec0d7ad085fac9a03605318684cc8faa29917b"
+      "sha": "e4734c7c1a09272e5fad0713cee2b35979eedad4"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",
