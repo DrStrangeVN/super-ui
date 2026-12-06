@@ -70,6 +70,12 @@ Read **only** the specific `SKILL.md` needed for the current task.
 |---|---|---|
 | `find-animation-opportunities` | [find-animation-opportunities/SKILL.md](find-animation-opportunities/SKILL.md) | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks "what could be ani |
 
+## fix-layout-shift
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `fix-layout-shift` | [fix-layout-shift/SKILL.md](fix-layout-shift/SKILL.md) | Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen afte |
+
 ## gestures
 
 | Skill | Entry | Purpose |
