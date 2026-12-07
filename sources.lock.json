@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:49:14.725Z",
+  "updatedAt": "2026-12-07T01:34:47.380Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
-      "commitDate": "2026-12-03T00:06:00+03:00",
+      "sha": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+      "commitDate": "2026-12-06T20:23:54+03:00",
       "fileCount": 51
     },
     "dimillian-swiftui": {
@@ -118,8 +118,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
-      "commitDate": "2026-11-18T23:11:30-05:00",
+      "sha": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+      "commitDate": "2026-12-06T10:19:56-05:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -206,8 +206,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "9b553f6f9ae69c4fa6d9cbeccc97f96d4c229d87",
-      "commitDate": "2026-12-06T11:05:30+07:00",
+      "sha": "10c940056cce709c05df020b40e7113d62b3a30e",
+      "commitDate": "2026-12-06T20:04:28+07:00",
       "fileCount": 217
     },
     "userinterface-wiki": {
@@ -294,7 +294,7 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "25b1c1f207a7b19afb78864ede88ca09a54b8552"
+      "sha": "f600ff61d53330c5e0169ececbb691b4e318235a"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
