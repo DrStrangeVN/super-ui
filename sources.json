@@ -63,7 +63,17 @@
         "design-md/warp",
         "design-md/opencode.ai",
         "design-md/framer",
-        "design-md/intercom"
+        "design-md/intercom",
+        "design-md/anthropic",
+        "design-md/openai",
+        "design-md/ollama",
+        "design-md/perplexity",
+        "design-md/v0",
+        "design-md/retool",
+        "design-md/cohere",
+        "design-md/arc",
+        "design-md/elevenlabs",
+        "design-md/expo"
       ],
       "copies": [
         { "from": "design-md", "to": "." }

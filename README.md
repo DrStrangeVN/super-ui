@@ -43,7 +43,7 @@ super-ui/
 | `cupertino-native-ios` | Native iOS 26 `TabView` + grouped inset cards + Dynamic Type | iPhone/iPad consumer utilities, health, habits | Native iOS 26 bars |
 | `minimal-bento-showcase` | Monochrome neutral grid + asymmetric Bento tiles | Product launches, SaaS marketing, minimal storefronts | Sticky pill nav only |
 
-## 8-Lane Coverage (24 Engines · 25 Brand Specs · 15 Tracked Runtimes)
+## 8-Lane Coverage (24 Engines · 35 Brand Specs · 15 Tracked Runtimes)
 
 | Lane | Engines / Companions | Focus |
 |---|---|---|
@@ -52,7 +52,7 @@ super-ui/
 | **3** | `hig-agent-skills`, `dimillian-swiftui`, `swiftui-expert`, `swiftui-pro-twostraws`, `swift-ios-ui`, `expo-ui`, `wshobson-ui` | iOS 26 & macOS SwiftUI Pro, HIG, navigation, MenuBarExtra, Expo native UI |
 | **4** | `interface-design`, `coss-ui`, `vercel-ui`, `shadcn`, `wshobson-ui`, `anthropic-frontend`, `ui-ux-local` | Web/SaaS design engineering, Cal.com `coss-ui` (Base UI), shadcn, Vercel Web Guidelines |
 | **5** | `emil-design`, `jakub-design`, `userinterface-wiki`, `oxfords`, `taste-skill`, `impeccable` | Emil Kowalski & Jakub Krehel craft, `userinterface-wiki`, `oxfords` slop checker, anti-slop polish |
-| **6** | `design-md` | 25 curated minimalist brand `DESIGN.md` specs (Apple, Linear, Vercel, Warp, DJI, Intercom, Framer, Stripe, Claude, Raycast, Notion, etc.) |
+| **6** | `design-md` | 35 curated minimalist brand `DESIGN.md` specs (Apple, Linear, Vercel, Warp, Anthropic, OpenAI, Perplexity, v0, Ollama, Arc, Retool, Cohere, ElevenLabs, Expo, etc.) |
 | **7** | `dnd-uiux`, `ui-ux-pro-max` | Vietnamese typography/diacritics (`viet-font-kit`), forms, dashboards, BM25 search |
 | **8** | `cross-platform-parity`, `ecc-ui-pack`, `wshobson-ui`, `dnd-uiux/audit-craft` | iOS <-> macOS <-> Web 1:1 parity, `loop-design-check`, WCAG & Light/Dark/Reduce-Transparency QA |
 

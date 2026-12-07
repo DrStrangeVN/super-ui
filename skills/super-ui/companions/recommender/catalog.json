@@ -169,7 +169,8 @@
       "brandRefs": [
         "engines/design-md/linear.app/DESIGN.md",
         "engines/design-md/vercel/DESIGN.md",
-        "engines/design-md/stripe/DESIGN.md"
+        "engines/design-md/stripe/DESIGN.md",
+        "engines/design-md/retool/DESIGN.md"
       ],
       "engineRefs": [
         "engines/interface-design/SKILL.md",
@@ -236,7 +237,9 @@
         "engines/design-md/linear.app/DESIGN.md",
         "engines/design-md/warp/DESIGN.md",
         "engines/design-md/opencode.ai/DESIGN.md",
-        "engines/design-md/supabase/DESIGN.md"
+        "engines/design-md/supabase/DESIGN.md",
+        "engines/design-md/ollama/DESIGN.md",
+        "engines/design-md/expo/DESIGN.md"
       ],
       "engineRefs": [
         "engines/interface-design/SKILL.md",
@@ -267,6 +270,11 @@
       },
       "brandRefs": [
         "engines/design-md/claude/DESIGN.md",
+        "engines/design-md/anthropic/DESIGN.md",
+        "engines/design-md/openai/DESIGN.md",
+        "engines/design-md/perplexity/DESIGN.md",
+        "engines/design-md/v0/DESIGN.md",
+        "engines/design-md/cohere/DESIGN.md",
         "engines/design-md/cursor/DESIGN.md",
         "engines/design-md/intercom/DESIGN.md",
         "engines/design-md/raycast/DESIGN.md"
@@ -515,7 +523,9 @@
       },
       "brandRefs": [
         "engines/design-md/apple/DESIGN.md",
+        "engines/design-md/arc/DESIGN.md",
         "engines/design-md/dji/DESIGN.md",
+        "engines/design-md/elevenlabs/DESIGN.md",
         "engines/design-md/figma/DESIGN.md"
       ],
       "engineRefs": [
@@ -549,7 +559,9 @@
         "engines/design-md/apple/DESIGN.md",
         "engines/design-md/framer/DESIGN.md",
         "engines/design-md/vercel/DESIGN.md",
-        "engines/design-md/linear.app/DESIGN.md"
+        "engines/design-md/linear.app/DESIGN.md",
+        "engines/design-md/arc/DESIGN.md",
+        "engines/design-md/elevenlabs/DESIGN.md"
       ],
       "engineRefs": [
         "engines/taste-skill/SKILL.md",

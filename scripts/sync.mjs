@@ -141,6 +141,46 @@ const DESIGN_MD_FAMILIES = {
     family: "Calm Light / Editorial & Finance",
     bestFor: "Customer inbox, AI support copilots, calm conversational SaaS workspaces",
   },
+  anthropic: {
+    family: "Calm Light / Editorial & Finance",
+    bestFor: "AI research editorial sites, warm ivory paper surfaces, sans+serif pairing & oat pills",
+  },
+  openai: {
+    family: "Calm Light / Editorial & Finance",
+    bestFor: "Near-monochrome AI research & product publications, crisp paper-white clarity",
+  },
+  ollama: {
+    family: "Precision Dark / Dev & Productivity",
+    bestFor: "Local AI & developer docs-as-UI, pure monochrome palette, zero-gradient clarity",
+  },
+  perplexity: {
+    family: "Calm Light / Editorial & Finance",
+    bestFor: "Answer engines, research copilots, quiet left-rail navigation & hairline tonal fills",
+  },
+  v0: {
+    family: "Calm Light / Editorial & Finance",
+    bestFor: "Prompt-first AI builders, Geist tight-tracked headings & hairline white surfaces",
+  },
+  retool: {
+    family: "Precision Dark / Dev & Productivity",
+    bestFor: "Internal tools, admin builders, warm charcoal-and-bone (#151515/#e9ebdf) precision UI",
+  },
+  cohere: {
+    family: "Calm Light / Editorial & Finance",
+    bestFor: "Enterprise AI interfaces, stark white editorial space & restrained mineral bands",
+  },
+  arc: {
+    family: "Apple & Native OS",
+    bestFor: "Apple-inspired spatial chrome, frosted pill switchers & calm editorial product pages",
+  },
+  elevenlabs: {
+    family: "Consumer & Commerce Clarity",
+    bestFor: "Voice/audio AI studios, warm magazine-like off-white layout, zero neon accents",
+  },
+  expo: {
+    family: "Precision Dark / Dev & Productivity",
+    bestFor: "Cross-platform mobile/React Native SDK portals, crisp white+black CTAs & JetBrains Mono",
+  },
 };
 
 function run(cmd, args, cwd = ROOT) {
