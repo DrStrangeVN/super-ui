@@ -6,7 +6,7 @@ Unified minimalist UI/UX skill hub, design-system vault, and feature-to-UI recom
 
 ```text
 super-ui/
-├── sources.json                          # 24 curated upstream/local engines + 15 tracked UI runtimes
+├── sources.json                          # 25 curated upstream/local engines + 15 tracked UI runtimes
 ├── sources.lock.json                     # Deterministic locked commits, versions & file counts
 ├── UPSTREAM-WATCH.md                     # Auto-generated upstream status table (engines + runtime SHAs)
 ├── skills/super-ui/
@@ -43,11 +43,11 @@ super-ui/
 | `cupertino-native-ios` | Native iOS 26 `TabView` + grouped inset cards + Dynamic Type | iPhone/iPad consumer utilities, health, habits | Native iOS 26 bars |
 | `minimal-bento-showcase` | Monochrome neutral grid + asymmetric Bento tiles | Product launches, SaaS marketing, minimal storefronts | Sticky pill nav only |
 
-## 8-Lane Coverage (24 Engines · 35 Brand Specs · 15 Tracked Runtimes)
+## 8-Lane Coverage (25 Engines · 35 Brand Specs · 15 Tracked Runtimes)
 
 | Lane | Engines / Companions | Focus |
 |---|---|---|
-| **1** | `apple-liquid-glass`, `tahoe-minimal-glass`, `liquid-glass-apple`, `ecc-ui-pack` | True translucent Liquid Glass, Tahoe 26 Chrome-Only Inset, iOS/macOS 26 `.glassEffect()` |
+| **1** | `apple-liquid-glass`, `tahoe-minimal-glass`, `liquid-glass-apple`, `glisse`, `ecc-ui-pack` | True translucent Liquid Glass (SwiftUI & React/Web `glisse`), Tahoe 26 Chrome-Only Inset, `.glassEffect()` |
 | **2** | `recommender`, `presets` | Feature-to-UI recommendation across 16 product archetypes & 6 clean presets |
 | **3** | `hig-agent-skills`, `dimillian-swiftui`, `swiftui-expert`, `swiftui-pro-twostraws`, `swift-ios-ui`, `expo-ui`, `wshobson-ui` | iOS 26 & macOS SwiftUI Pro, HIG, navigation, MenuBarExtra, Expo native UI |
 | **4** | `interface-design`, `coss-ui`, `vercel-ui`, `shadcn`, `wshobson-ui`, `anthropic-frontend`, `ui-ux-local` | Web/SaaS design engineering, Cal.com `coss-ui` (Base UI), shadcn, Vercel Web Guidelines |

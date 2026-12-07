@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:06:03.368Z",
+  "updatedAt": "2026-12-07T17:08:56.141Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -81,6 +81,16 @@
       "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
       "commitDate": "2026-12-03T18:07:12+01:00",
       "fileCount": 32
+    },
+    "glisse": {
+      "type": "git",
+      "repo": "https://github.com/0kzh/glisse.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "91ea5e93786588b57c952ba28add1a4192caecc0",
+      "commitDate": "2026-12-01T17:09:31-05:00",
+      "fileCount": 9
     },
     "hig-agent-skills": {
       "type": "git",

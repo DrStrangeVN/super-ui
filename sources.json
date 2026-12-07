@@ -206,6 +206,17 @@
       "generateIndex": true,
       "entrySkill": "INDEX.md"
     },
+    "glisse": {
+      "type": "git",
+      "repo": "https://github.com/0kzh/glisse.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/glisse"],
+      "copies": [
+        { "from": "skills/glisse", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
     "hig-agent-skills": {
       "type": "git",
       "repo": "https://github.com/justinwetch/HIGAgentSkills.git",
