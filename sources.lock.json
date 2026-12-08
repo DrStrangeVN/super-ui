@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:34:44.939Z",
+  "updatedAt": "2026-12-08T15:06:08.348Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "73052129b6d06f19b5687235cda582ab8d085cf3",
-      "commitDate": "2026-12-07T19:07:31+01:00",
+      "sha": "aa82c0ccbb8525fd8d96bedb40ac3094720082cd",
+      "commitDate": "2026-12-08T15:32:45+01:00",
       "fileCount": 32
     },
     "glisse": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "9a3b10596d595ec7e97064f0d439b7bc4576c366",
-      "commitDate": "2026-12-07T17:19:37-08:00",
+      "sha": "9196bd73e0dd7c6b949ace432922ed1fbc1236e8",
+      "commitDate": "2026-12-08T17:44:59+05:00",
       "fileCount": 63
     },
     "interface-design": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "102958398bc713f27ac352d84c0d3efce0544e95",
-      "commitDate": "2026-12-07T13:41:29-05:00",
+      "sha": "6d2a28b2c2fe56c853c4c5be6eebaac669a1e663",
+      "commitDate": "2026-12-08T15:17:50+01:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ad81b313fe9708039bde40a286605540bab736e9",
-      "commitDate": "2026-12-07T20:04:45+07:00",
+      "sha": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
+      "commitDate": "2026-12-08T20:04:41+07:00",
       "fileCount": 218
     },
     "userinterface-wiki": {
@@ -246,8 +246,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-      "commitDate": "2026-12-02T09:59:18-05:00",
+      "sha": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+      "commitDate": "2026-12-08T10:03:58-05:00",
       "fileCount": 28
     }
   },
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "675dcfc46892297c593cc729f64e5bfa955dcf5a"
+      "sha": "2aa2e5818ee39d33dc4a1b652af4f6b2583317f2"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -286,7 +286,7 @@
       "repo": "https://github.com/motiondivision/motion.git",
       "branch": "main",
       "role": "Spring-physics & gesture animation runtime for React/Web",
-      "sha": "00dc9a024f3793fdd8f1d7b377cf61d0fd274db4"
+      "sha": "a0edfa4242aa3571eaea010e258e702117a1be6e"
     },
     "motion-primitives": {
       "repo": "https://github.com/ibelick/motion-primitives.git",
@@ -322,7 +322,7 @@
       "repo": "https://github.com/tailwindlabs/tailwindcss.git",
       "branch": "main",
       "role": "Utility-first CSS engine & v4 design token compiler",
-      "sha": "07c0384ff1213954cf134e56dc43f18ecc1b21f4"
+      "sha": "ca814191bda1d89d736dd67e66df3cf04832e9d1"
     },
     "tremor": {
       "repo": "https://github.com/tremorlabs/tremor.git",
