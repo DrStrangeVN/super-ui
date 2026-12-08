@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T17:08:56.141Z",
+  "updatedAt": "2026-12-08T01:34:44.939Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
-      "commitDate": "2026-12-03T18:07:12+01:00",
+      "sha": "73052129b6d06f19b5687235cda582ab8d085cf3",
+      "commitDate": "2026-12-07T19:07:31+01:00",
       "fileCount": 32
     },
     "glisse": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d94baf8aebc4a470f0e81cddcb0795d7bf4b76a8",
-      "commitDate": "2026-12-07T14:34:26+05:00",
+      "sha": "9a3b10596d595ec7e97064f0d439b7bc4576c366",
+      "commitDate": "2026-12-07T17:19:37-08:00",
       "fileCount": 63
     },
     "interface-design": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
-      "commitDate": "2026-12-06T10:19:56-05:00",
+      "sha": "102958398bc713f27ac352d84c0d3efce0544e95",
+      "commitDate": "2026-12-07T13:41:29-05:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e4734c7c1a09272e5fad0713cee2b35979eedad4",
-      "commitDate": "2026-12-06T12:30:16+04:00",
+      "sha": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "commitDate": "2026-12-08T01:07:39+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -280,7 +280,7 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "48ed051b12ba9a8932ef3eb17a6f2af746875f3b"
+      "sha": "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
@@ -304,13 +304,13 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "f600ff61d53330c5e0169ececbb691b4e318235a"
+      "sha": "0c576f6afb3d712766ef027d0da540105c2d52dc"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "e4734c7c1a09272e5fad0713cee2b35979eedad4"
+      "sha": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",
@@ -322,7 +322,7 @@
       "repo": "https://github.com/tailwindlabs/tailwindcss.git",
       "branch": "main",
       "role": "Utility-first CSS engine & v4 design token compiler",
-      "sha": "30cfc528020405fb69c28d3904758c3cb0e4fd96"
+      "sha": "07c0384ff1213954cf134e56dc43f18ecc1b21f4"
     },
     "tremor": {
       "repo": "https://github.com/tremorlabs/tremor.git",
