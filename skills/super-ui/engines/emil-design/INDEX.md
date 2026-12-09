@@ -88,6 +88,12 @@ Read **only** the specific `SKILL.md` needed for the current task.
 |---|---|---|
 | `improve-animations` | [improve-animations/SKILL.md](improve-animations/SKILL.md) | Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code |
 
+## interrupt-ui
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `interrupt-ui` | [interrupt-ui/SKILL.md](interrupt-ui/SKILL.md) | Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when |
+
 ## learn-taste
 
 | Skill | Entry | Purpose |

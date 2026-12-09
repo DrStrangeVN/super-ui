@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:06:08.348Z",
+  "updatedAt": "2026-12-09T01:34:07.607Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -68,9 +68,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
-      "commitDate": "2026-12-02T16:34:16+01:00",
-      "fileCount": 34
+      "sha": "fba220cc17cf5699e925e6b7eac006c36eed0d00",
+      "commitDate": "2026-12-08T21:32:39+01:00",
+      "fileCount": 35
     },
     "expo-ui": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "aa82c0ccbb8525fd8d96bedb40ac3094720082cd",
-      "commitDate": "2026-12-08T15:32:45+01:00",
+      "sha": "d7589dd9875ad491421babcd1cc530a330cee9d4",
+      "commitDate": "2026-12-08T17:09:13+01:00",
       "fileCount": 32
     },
     "glisse": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "9196bd73e0dd7c6b949ace432922ed1fbc1236e8",
-      "commitDate": "2026-12-08T17:44:59+05:00",
+      "sha": "3e7440a7fd3aa2f611e2b5b06a1bf294cba7e934",
+      "commitDate": "2026-12-08T17:15:40-08:00",
       "fileCount": 63
     },
     "interface-design": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "6d2a28b2c2fe56c853c4c5be6eebaac669a1e663",
-      "commitDate": "2026-12-08T15:17:50+01:00",
+      "sha": "185cb53a3035d48212cb9b553770400c89e249f3",
+      "commitDate": "2026-12-08T18:07:59+01:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -216,9 +216,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
-      "commitDate": "2026-12-08T20:04:41+07:00",
-      "fileCount": 218
+      "sha": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
+      "commitDate": "2026-12-09T08:09:35+07:00",
+      "fileCount": 219
     },
     "userinterface-wiki": {
       "type": "git",
@@ -246,8 +246,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-      "commitDate": "2026-12-08T10:03:58-05:00",
+      "sha": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "commitDate": "2026-12-08T11:59:09-05:00",
       "fileCount": 28
     }
   },
