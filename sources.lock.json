@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T01:34:07.607Z",
+  "updatedAt": "2026-12-09T17:34:31.602Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -68,9 +68,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "fba220cc17cf5699e925e6b7eac006c36eed0d00",
-      "commitDate": "2026-12-08T21:32:39+01:00",
-      "fileCount": 35
+      "sha": "1251a9da920a3bb161f5210fa812c0d5e3405712",
+      "commitDate": "2026-12-09T14:31:47+01:00",
+      "fileCount": 34
     },
     "expo-ui": {
       "type": "git",
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "3e7440a7fd3aa2f611e2b5b06a1bf294cba7e934",
-      "commitDate": "2026-12-08T17:15:40-08:00",
+      "sha": "446a8aa66ce04ca9cfc5290c8b6352507cb57942",
+      "commitDate": "2026-12-09T01:05:35-08:00",
       "fileCount": 63
     },
     "interface-design": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "2aa2e5818ee39d33dc4a1b652af4f6b2583317f2"
+      "sha": "ddfc99a93ae05c8e28db703a999e013089ffc4ea"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -280,7 +280,7 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
+      "sha": "c7977adf07596b573bb01ff83e9c29501d1e341b"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
@@ -322,7 +322,7 @@
       "repo": "https://github.com/tailwindlabs/tailwindcss.git",
       "branch": "main",
       "role": "Utility-first CSS engine & v4 design token compiler",
-      "sha": "ca814191bda1d89d736dd67e66df3cf04832e9d1"
+      "sha": "4a74dde2ee972de7f58548ac6f8b626ffc19f002"
     },
     "tremor": {
       "repo": "https://github.com/tremorlabs/tremor.git",
