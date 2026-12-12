@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T20:22:45.482Z",
+  "updatedAt": "2026-12-12T19:11:42.083Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382",
-      "commitDate": "2026-12-10T16:39:50-08:00",
+      "sha": "d5d8b7526ed8818e8715ae446ed60dc3d949c900",
+      "commitDate": "2026-12-12T01:35:15-08:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
-      "commitDate": "2026-12-10T01:52:19+01:00",
+      "sha": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "commitDate": "2026-12-12T17:30:22+01:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a",
-      "commitDate": "2026-12-10T14:06:18+07:00",
+      "sha": "d638695a5f42a9ccf347025b6703872183d86f1d",
+      "commitDate": "2026-12-12T20:07:11+07:00",
       "fileCount": 219
     },
     "userinterface-wiki": {
@@ -246,8 +246,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-      "commitDate": "2026-12-08T11:59:09-05:00",
+      "sha": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+      "commitDate": "2026-12-12T10:42:04-05:00",
       "fileCount": 28
     }
   },
@@ -304,7 +304,7 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "d90dd2f7f657a79c221cd0028309e6ed71423ec0"
+      "sha": "a45c1dfac45c50e0ccfb0a1f6c3b7dae16e82ef1"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
