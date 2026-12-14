@@ -8,13 +8,13 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `ios-accessibility` | [ios-accessibility/SKILL.md](ios-accessibility/SKILL.md) | Build and audit SwiftUI, UIKit, and AppKit accessibility for VoiceOver, Voice Control, Switch Control, Full Keyboard Access, Dynamic Type, focus restoration, labels/traits/actions, traversal, custom rotors, NSAccessibili |
+| `ios-accessibility` | [ios-accessibility/SKILL.md](ios-accessibility/SKILL.md) | Build and audit SwiftUI, UIKit, and AppKit accessibility across assistive technologies. Use when supporting VoiceOver, Voice Control, Switch Control, Full Keyboard Access, Dynamic Type, custom rotors, or NSAccessibility, |
 
 ## ios-localization
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `ios-localization` | [ios-localization/SKILL.md](ios-localization/SKILL.md) | Implement, review, or improve localization and internationalization in iOS/macOS apps — String Catalogs (.xcstrings), generated localizable symbols, stable key naming, LocalizedStringKey, LocalizedStringResource, plurali |
+| `ios-localization` | [ios-localization/SKILL.md](ios-localization/SKILL.md) | Implement and review localization and internationalization in Apple apps. Use when configuring String Catalogs (.xcstrings) and generated localization symbols, working with LocalizedStringKey or LocalizedStringResource,  |
 
 ## swiftui-animation
 
@@ -26,19 +26,19 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `swiftui-gestures` | [swiftui-gestures/SKILL.md](swiftui-gestures/SKILL.md) | Implement, review, or improve SwiftUI gesture handling. Use when adding tap, long press, drag, magnify, or rotate gestures, composing gestures with simultaneously/sequenced/exclusively, managing transient state with @Ges |
+| `swiftui-gestures` | [swiftui-gestures/SKILL.md](swiftui-gestures/SKILL.md) | Implement and review SwiftUI gesture handling. Use when adding tap, long press, drag, MagnifyGesture, or RotateGesture interactions, filtering input sources with iOS 27+ GestureInputKinds, composing simultaneous, sequenc |
 
 ## swiftui-layout-components
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `swiftui-layout-components` | [swiftui-layout-components/SKILL.md](swiftui-layout-components/SKILL.md) | Build SwiftUI layouts using stacks, grids, lists, scroll views, forms, and controls. Covers VStack/HStack/ZStack, LazyVGrid/LazyHGrid, List with sections and swipe actions, ScrollView with ScrollPosition and scroll-drive |
+| `swiftui-layout-components` | [swiftui-layout-components/SKILL.md](swiftui-layout-components/SKILL.md) | Build SwiftUI layouts with stacks, grids, lists, scroll views, adaptive arrangements, forms, and controls. Use when constructing LazyVGrid or LazyHGrid collections, sectioned Lists, ScrollView with ScrollPosition, iOS 27 |
 
 ## swiftui-liquid-glass
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `swiftui-liquid-glass` | [swiftui-liquid-glass/SKILL.md](swiftui-liquid-glass/SKILL.md) | Implement, review, or improve SwiftUI Liquid Glass effects for iOS 26+. Covers glassEffect modifier, GlassEffectContainer, glass button styles, glass toolbar/tab bar, static status badges vs interactive controls, morphin |
+| `swiftui-liquid-glass` | [swiftui-liquid-glass/SKILL.md](swiftui-liquid-glass/SKILL.md) | Design SwiftUI Liquid Glass surfaces and bars on iOS 26+. Use when grouping glassEffect views, morphing glass with stable IDs, styling glass buttons and scroll edges, managing toolbar overflow or minimization on iOS 27,  |
 
 ## swiftui-navigation
 
@@ -50,7 +50,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `swiftui-patterns` | [swiftui-patterns/SKILL.md](swiftui-patterns/SKILL.md) | Builds and reviews SwiftUI views with modern MV architecture, state, composition, isolated previews, and migration guidance. Covers @Observable ownership, @State/@Bindable/@Environment wiring, view decomposition, ViewMod |
+| `swiftui-patterns` | [swiftui-patterns/SKILL.md](swiftui-patterns/SKILL.md) | Structure SwiftUI views and view state. Use when deciding who owns @Observable, @State, @Bindable or @Environment data, decomposing views and modifiers, loading data with .task, isolating previews, or adopting SwiftUI do |
 
 ## swiftui-performance
 
@@ -62,10 +62,10 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `tipkit` | [tipkit/SKILL.md](tipkit/SKILL.md) | Implement and review Apple TipKit feature-discovery UI for iOS 17+ apps. Use when adding or auditing in-app tips, contextual help, coach marks, Tip, TipView, popoverTip, rules, events, actions, display frequency, testing |
+| `tipkit` | [tipkit/SKILL.md](tipkit/SKILL.md) | Show contextual feature tips with TipKit. Use when adding TipView or popoverTip, defining eligibility rules and events, controlling display frequency, testing tip state, or coordinating TipGroup and CloudKit synchronizat |
 
 ## widgetkit
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `widgetkit` | [widgetkit/SKILL.md](widgetkit/SKILL.md) | Implement, review, or improve WidgetKit widgets and controls. Use when building Home Screen, Lock Screen, StandBy, or CarPlay widgets with timeline providers; configurable widgets with AppIntentTimelineProvider; interact |
+| `widgetkit` | [widgetkit/SKILL.md](widgetkit/SKILL.md) | Implement and review WidgetKit widgets and Control Center controls. Use when building Home Screen, Lock Screen, StandBy, or CarPlay widgets with timeline or AppIntentTimelineProvider configurations, interactive controls  |
