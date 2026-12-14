@@ -1,198 +1,398 @@
-/* True Translucent Apple Liquid Glass CSS Tokens (T-VPN v4 / Loon Mac Standard)
+/* ============================================================================
+ * True Translucent Apple Liquid Glass CSS Tokens — Forensic Loon Mac v0.5.0
  * For Web, WKWebView (macOS/iOS), and Electron apps.
  *
- * CRITICAL macOS RULE (WKWebView / Electron over NSVisualEffectView hud-window):
- *   Set body.is-macos -> --blur: none on sidebar & Bento cards!
- *   macOS NSVisualEffectView(material: .hudWindow, state: .active) ALREADY blurs behind-window.
- *   Adding CSS backdrop-filter: saturate(160%) on top double-saturates wallpapers (neon cyan distortion).
- *   Reserve --overlay-blur ONLY for floating overlays (menus/modals/popovers) & iOS/Web views.
- *
- * CRITICAL WebKit RULE:
- *   Always declare direct rgba(..., var(--card-alpha)) for --card-bg and --panel separately
- *   (NEVER chain --card-bg: var(--panel)) so static buttons repaint instantaneously on Light/Dark switch.
- */
+ * FORENSIC LOON GROUND TRUTH:
+ *   1. Native macOS uses NSVisualEffectView(material: .popover, blendingMode: .behindWindow, state: .active).
+ *   2. Window & Sidebar overlays are 0% transparent at default Loon (tr=0.56) — NO milky white sidebar slab!
+ *   3. Sidebar active row = borderless translucent accent wash (rgba(23,110,245,0.11)) + accent icon & label.
+ *   4. Bento cards (HomeCardView) = borderless 18px squircle, white@0.42 Light / rgba(24,28,36,0.50) Dark.
+ *   5. ZERO drop shadows (box-shadow: none) and ZERO fake bright white specular top bevels (inset 0 1px 0).
+ *   6. Controls (HomeTextActionButton / HomeStyledTextField) = borderless soft fills; focus ring on :focus only.
+ *   7. CRITICAL macOS WebView rule: body.is-macos -> --blur: none; --sidebar-blur: none (no double-blur!).
+ *   8. CRITICAL WebKit rule: declare direct rgba(..., var(--card-alpha)) in both :root and dark theme.
+ * ============================================================================ */
 
 :root {
   --glass-tr: 0.56;
   --ease-glass: cubic-bezier(0.16, 1, 0.3, 1);
 
-  /* Piecewise-linear alpha anchors (Loon Balanced tr=0.56 Light default) */
-  --outer-alpha: 0;
-  --side-alpha: 0.08;
-  --card-alpha: 0.44;
-  --field-alpha: 0.42;
+  /* Loon Balanced (tr = 0.56) exact alpha anchors */
+  --window-alpha: 0;
+  --sidebar-alpha: 0;
+  --card-alpha: 0.42;
+  --card-hover-alpha: 0.54;
+  --control-alpha: 0.48;
+  --elevated-alpha: 0.90;
 
   color-scheme: light;
-  --outer-bg: rgba(226, 230, 236, var(--outer-alpha));
-  --sidebar-bg: rgba(255, 255, 255, var(--side-alpha));
-  --panel: rgba(255, 255, 255, var(--card-alpha));
+  --window-bg: rgba(232, 236, 242, var(--window-alpha));
+  --sidebar-bg: rgba(242, 245, 249, var(--sidebar-alpha));
   --card-bg: rgba(255, 255, 255, var(--card-alpha));
-  --field-bg: rgba(255, 255, 255, var(--field-alpha));
-  --modal-bg: rgba(246, 248, 252, 0.92);
-  --raised-bg: rgba(24, 35, 52, 0.055);
-  --hover-bg: rgba(255, 255, 255, 0.28);
-  --selected-pill: rgba(255, 255, 255, 0.46); /* Pure frosted white pill — NO blue paint */
-  --line: rgba(24, 35, 52, 0.075);
-  --line-strong: rgba(24, 35, 52, 0.13);
-  --specular-top: inset 0 0.75px 0 rgba(255, 255, 255, 0.74);
-  --specular-subtle: inset 0 0.5px 0 rgba(255, 255, 255, 0.65);
-  --card-shadow: inset 0 0.75px 0 rgba(255, 255, 255, 0.72), 0 2px 10px rgba(0, 0, 0, 0.04);
+  --card-hover: rgba(255, 255, 255, var(--card-hover-alpha));
+  --control-bg: rgba(255, 255, 255, var(--control-alpha));
+  --control-hover: rgba(255, 255, 255, 0.64);
+  --well-bg: rgba(15, 23, 42, 0.045);       /* Soft sunken input / tray well — zero wireframe border */
+  --well-hover: rgba(15, 23, 42, 0.068);
+  --elevated-bg: rgba(246, 249, 253, var(--elevated-alpha));
 
-  /* Disable CSS blur on macOS native vibrancy; enable on iOS/Web & floating overlays */
+  /* Hairlines only (HomeHairlineView: physical 1px / 0.5pt Retina ultra-light) */
+  --hairline: rgba(0, 0, 0, 0.06);
+  --hairline-strong: rgba(0, 0, 0, 0.10);
+
+  /* Loon Accent & Sidebar Selection (HomeTheme @ 0x1000da848 & HomeNavigationButton @ 0x1000ec4c8) */
+  --accent: #176EF5;
+  --accent-nav-bg: rgba(23, 110, 245, 0.11);
+  --accent-cta-bg: rgba(23, 110, 245, 0.15);
+  --accent-cta-hover: rgba(23, 110, 245, 0.23);
+  --accent-cta-text: #0B52C6; /* WCAG AA >= 4.5:1 over bright wallpapers */
+  --accent-ring: rgba(23, 110, 245, 0.28);
+  --nav-hover: rgba(0, 0, 0, 0.04);
+
+  /* High-Contrast Native Ink & Loon Semantic Palette */
+  --ink-1: #1C2330;
+  --ink-2: #525D6E;
+  --ink-3: #7A8699;
+  --ok: #14A366;
+  --warn: #F28B1F;
+  --err: #ED2E1F;
+  --purple: #7A4AF2;
+
+  /* Zero Drop Shadows · Zero Specular Mirror Bevels */
+  --shadow-card: none;
+  --shadow-float: none;
+  --specular-top: transparent;
+
+  /* Blur: off on native macOS NSVisualEffectView(.popover), subtle on overlays & Web preview */
   --blur: none;
-  --overlay-blur: blur(32px) saturate(140%);
+  --sidebar-blur: none;
+  --overlay-blur: blur(20px) saturate(118%);
 
-  /* High-Contrast Calm Nordic Ink (crisp over ANY colorful desktop wallpaper) */
-  --text: #1D2430;
-  --muted: #475060;
-  --dim: #667082;
-  --primary: #2F66C2;
-  --primary-frosted: rgba(47, 102, 194, 0.12);
-  --primary-rim: rgba(47, 102, 194, 0.22);
-  --green: #248A5E;
-  --amber: #B36D2B;
-  --rose: #BF4B60;
-  --indigo: #5E56B0;
-
+  /* Concentric Loon Radii */
   --r-window: 20px;
-  --r-bento: 18px;
-  --r-panel: 16px;
-  --r-sheet: 14px;
-  --r-tile: 12px;
-  --r-control: 9px;
-  --r-pill: 999px;
+  --r-card: 18px;
+  --r-sheet: 16px;
+  --r-popover: 14px;
+  --r-nav: 10px;
+  --r-control: 8px;
 }
 
 body.is-ios,
-body.is-web {
-  --blur: blur(22px) saturate(135%);
-  --outer-bg: transparent;
+body.is-web,
+body:not(.is-macos) {
+  --blur: blur(14px) saturate(112%);
+  --sidebar-blur: blur(16px) saturate(112%);
+}
+
+body.is-macos {
+  --blur: none;
+  --sidebar-blur: none;
+  background: transparent !important;
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --outer-alpha: 0.20;
-  --side-alpha: 0.26;
-  --card-alpha: 0.46;
-  --field-alpha: 0.07;
+  --card-alpha: 0.50;
+  --card-hover-alpha: 0.60;
+  --window-bg: rgba(20, 23, 29, var(--window-alpha));
+  --sidebar-bg: rgba(26, 30, 38, var(--sidebar-alpha));
+  --card-bg: rgba(24, 28, 36, var(--card-alpha));
+  --card-hover: rgba(34, 39, 50, var(--card-hover-alpha));
+  --control-bg: rgba(255, 255, 255, 0.085);
+  --control-hover: rgba(255, 255, 255, 0.14);
+  --well-bg: rgba(255, 255, 255, 0.065);
+  --well-hover: rgba(255, 255, 255, 0.095);
+  --elevated-bg: rgba(24, 28, 36, var(--elevated-alpha));
 
-  --outer-bg: rgba(12, 17, 28, var(--outer-alpha));
-  --sidebar-bg: rgba(16, 21, 34, var(--side-alpha));
-  --panel: rgba(27, 34, 50, var(--card-alpha));
-  --card-bg: rgba(27, 34, 50, var(--card-alpha));
-  --field-bg: rgba(255, 255, 255, var(--field-alpha));
-  --modal-bg: rgba(22, 27, 40, 0.92);
-  --raised-bg: rgba(255, 255, 255, 0.065);
-  --hover-bg: rgba(255, 255, 255, 0.06);
-  --selected-pill: rgba(255, 255, 255, 0.11);
-  --line: rgba(255, 255, 255, 0.085);
-  --line-strong: rgba(255, 255, 255, 0.15);
-  --specular-top: inset 0 0.75px 0 rgba(255, 255, 255, 0.14);
-  --specular-subtle: inset 0 0.5px 0 rgba(255, 255, 255, 0.10);
-  --card-shadow: inset 0 0.75px 0 rgba(255, 255, 255, 0.13), 0 2px 12px rgba(0, 0, 0, 0.22);
+  --hairline: rgba(255, 255, 255, 0.085);
+  --hairline-strong: rgba(255, 255, 255, 0.14);
 
-  --text: #E6EBF4;
-  --muted: #9AA5BC;
-  --dim: #74809A;
-  --primary: #5B8DEF;
-  --primary-frosted: rgba(91, 141, 239, 0.20);
-  --primary-rim: rgba(91, 141, 239, 0.34);
-  --green: #4CC99A;
-  --amber: #E6B35A;
-  --rose: #E87C8E;
-  --indigo: #9B92E8;
+  --accent: #5C9EFF;
+  --accent-nav-bg: rgba(92, 158, 255, 0.18);
+  --accent-cta-bg: rgba(92, 158, 255, 0.22);
+  --accent-cta-hover: rgba(92, 158, 255, 0.30);
+  --accent-cta-text: #7BB5FF;
+  --accent-ring: rgba(92, 158, 255, 0.32);
+  --nav-hover: rgba(255, 255, 255, 0.055);
+
+  --ink-1: #EAEFF7;
+  --ink-2: #A6B2C6;
+  --ink-3: #758298;
+  --ok: #34D399;
+  --warn: #FBBF24;
+  --err: #F87171;
+  --purple: #A78BFA;
+
+  --shadow-card: none;
+  --shadow-float: none;
+  --specular-top: transparent;
 }
 
-/* Pure Neutral Frosted Bento Card — ZERO colored washes or gradients */
+/* Seamless Transparent Sidebar (Loon HomeTabBarView) */
+.glass-sidebar {
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--hairline);
+  backdrop-filter: var(--sidebar-blur);
+  -webkit-backdrop-filter: var(--sidebar-blur);
+}
+
+/* Loon Sidebar Navigation Item — Accent-Tinted Borderless Active Pill */
+.glass-nav-item {
+  height: 36px;
+  padding: 0 11px;
+  border-radius: var(--r-nav);
+  border: none;
+  background: transparent;
+  color: var(--ink-1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.glass-nav-item:hover { background: var(--nav-hover); }
+.glass-nav-item.active {
+  background: var(--accent-nav-bg);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Borderless 18px Squircle Bento Card (Loon HomeCardView + Zero Shadow) */
 .glass-bento {
   background: var(--card-bg);
   backdrop-filter: var(--blur);
   -webkit-backdrop-filter: var(--blur);
-  border-radius: var(--r-bento);
-  border: 0.5px solid var(--line);
-  box-shadow: var(--card-shadow);
+  border-radius: var(--r-card);
+  border: none;
+  box-shadow: none;
 }
 
-/* Circular Frosted Topbar Icon Button (T-VPN standard) */
-.glass-icon-btn {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--card-bg);
-  border: 0.5px solid var(--line);
-  box-shadow: var(--specular-subtle);
-  color: var(--muted);
-}
-.glass-icon-btn:hover { background: var(--selected-pill); color: var(--text); }
-
-/* Calm Frosted Primary CTA Pill (T-VPN "+ Import" language — max 1 per screen) */
-.glass-cta {
-  padding: 5px 14px;
-  border-radius: var(--r-pill);
-  background: var(--primary-frosted);
-  border: 0.5px solid var(--primary-rim);
-  box-shadow: var(--specular-subtle);
-  color: var(--primary);
-  font-weight: 620;
-}
-
-/* Neutral Frosted Secondary Button (Zero blue wash) */
+/* Borderless Action Button (Loon HomeTextActionButton) */
 .glass-btn {
-  padding: 5px 12px;
-  border-radius: var(--r-pill);
-  background: var(--field-bg);
-  border: 0.5px solid var(--line-strong);
-  box-shadow: var(--specular-subtle);
-  color: var(--text);
+  height: 32px;
+  padding: 0 13px;
+  border-radius: var(--r-nav);
+  border: none;
+  background: var(--control-bg);
+  color: var(--ink-1);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
 }
+.glass-btn:hover { background: var(--control-hover); }
 
-/* Minimal Semantic Dot Pill (Replaces painted colored badges) */
-.glass-dot-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 2px 8px;
-  border-radius: var(--r-pill);
-  background: var(--raised-bg);
-  border: 0.5px solid var(--line);
-  color: var(--text);
-  font-size: 11px;
+/* Calm Frosted Accent Primary CTA (Max 1 per screen — zero screaming solid bar) */
+.glass-cta {
+  height: 32px;
+  padding: 0 14px;
+  border-radius: var(--r-nav);
+  border: none;
+  background: var(--accent-cta-bg);
+  color: var(--accent-cta-text);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
 }
-.glass-dot-tag .dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.glass-cta:hover { background: var(--accent-cta-hover); }
 
-.glass-modal {
-  background: var(--modal-bg);
-  backdrop-filter: var(--overlay-blur);
-  -webkit-backdrop-filter: var(--overlay-blur);
-  border-radius: var(--r-sheet);
-  border: 0.5px solid var(--line-strong);
-  box-shadow: var(--specular-top), 0 18px 48px rgba(0, 0, 0, 0.18);
+/* Circular Borderless Topbar Icon Button */
+.glass-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: var(--control-bg);
+  color: var(--ink-2);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
 }
+.glass-icon-btn:hover { background: var(--control-hover); color: var(--ink-1); }
 
+/* Sunken Borderless Input Well (Loon HomeStyledTextField) */
 .glass-input, .glass-editor {
-  background: var(--field-bg);
-  color: var(--text);
-  border: 0.5px solid var(--line-strong);
+  background: var(--well-bg);
+  color: var(--ink-1);
+  border: 1px solid transparent;
   border-radius: var(--r-control);
   outline: none;
 }
+.glass-input:focus, .glass-editor:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-ring);
+}
 
-/* 3-Tier T-VPN Bento Grid */
-.bento-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.bento-main { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 12px; align-items: start; }
+/* Unified Sunken Segmented Tray (Loon HomeFlowModeControl) */
+.glass-seg-tray {
+  display: inline-grid;
+  gap: 3px;
+  padding: 3px;
+  border-radius: var(--r-nav);
+  background: var(--well-bg);
+}
+.glass-seg-item {
+  border: none;
+  border-radius: var(--r-control);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.glass-seg-item.active {
+  background: var(--accent-nav-bg);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Floating Modal / Popover — Zero Drop Shadow, Crisp Frosted Separation */
+.glass-modal {
+  background: var(--elevated-bg);
+  backdrop-filter: var(--overlay-blur);
+  -webkit-backdrop-filter: var(--overlay-blur);
+  border-radius: var(--r-sheet);
+  border: 1px solid var(--hairline-strong);
+  box-shadow: none;
+}
+
+/* Semantic 6px Dot Indicator (Replaces painted colored badges) */
+.glass-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; flex: none; }
+
+/* 3-Tier Loon Bento Grid */
+.bento-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.bento-main { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 14px; align-items: start; }
 
 @media (max-width: 960px) { .bento-main { grid-template-columns: 1fr; } }
 @media (max-width: 768px) {
   .bento-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .bento-kpis > :last-child { grid-column: 1 / -1; }
-  /* Mobile drawer: ALWAYS hide with display:none when closed to avoid WebKit backdrop ghosting */
-  .side { display: none; position: fixed; inset: 0 auto 0 0; width: 270px; z-index: 150; }
-  body.m-nav-on .shell { z-index: 145; }
-  body.m-nav-on .side { display: flex; }
+  .glass-sidebar { display: none; position: fixed; inset: 0 auto 0 0; width: 260px; z-index: 150; }
+  body.m-nav-on .glass-sidebar { display: flex; }
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  :root { --glass-tr: 0; --blur: none; --overlay-blur: none; }
+  :root {
+    --glass-tr: 0;
+    --window-alpha: 0.98;
+    --sidebar-alpha: 0.94;
+    --card-alpha: 0.94;
+    --blur: none;
+    --sidebar-blur: none;
+    --overlay-blur: none;
+  }
+}
+
+/* ============================================================================
+ * Unified iPhone Borderless Porcelain / Midnight / Pure OLED + Snug Auto-Hide Dock
+ * (Loon 3.5 / T-VPN v5.5 / T-Money v3.5 — strictly scoped to iPhone <= 760px)
+ * Pair with <meta name="viewport" content="..., viewport-fit=cover"> and
+ * WKWebView scrollView.contentInsetAdjustmentBehavior = .never.
+ * ============================================================================ */
+:root {
+  --ios-safe-top: 0px;
+  --ios-safe-bottom: 0px;
+  /* Snug clearance: 16px above screen bottom on 34px Face ID iPhones */
+  --ios-dock-bottom: max(10px, calc(var(--ios-safe-bottom) - 18px));
+}
+
+@media (max-width: 760px) {
+  html.light body.is-ios,
+  body.is-ios[data-ios-theme="light"] {
+    background: #F5F6FA !important;
+    --ios-canvas: #F5F6FA;
+    --ios-card: #FFFFFF;
+    --ios-card-2: #EFF1F7;
+    --ios-menu-bg: rgba(255, 255, 255, 0.94);
+    --ios-divider: rgba(15, 23, 42, 0.06);
+    --ios-shadow: 0 3px 10px rgba(15, 23, 42, 0.032);
+    --ios-dock-shadow: 0 10px 30px rgba(15, 23, 42, 0.11);
+    --ios-ink-1: #111827;
+    --ios-ink-2: #64748B;
+    --ios-ink-3: #8E95A5;
+  }
+
+  html:not(.light) body.is-ios,
+  body.is-ios[data-ios-theme="midnight"] {
+    background: #12121D !important;
+    --ios-canvas: #12121D;
+    --ios-card: #1E1E2C;
+    --ios-card-2: #292A3D;
+    --ios-menu-bg: rgba(30, 30, 44, 0.93);
+    --ios-divider: rgba(255, 255, 255, 0.065);
+    --ios-shadow: none;
+    --ios-dock-shadow: 0 12px 34px rgba(0, 0, 0, 0.44);
+    --ios-ink-1: #FFFFFF;
+    --ios-ink-2: #AEB4CC;
+    --ios-ink-3: #9097B4;
+  }
+
+  /* Higher specificity than html:not(.light) body.is-ios so Pure OLED is never overwritten */
+  html:not(.light) body.is-ios[data-ios-theme="oled"],
+  body.is-ios[data-ios-theme="oled"] {
+    background: #000000 !important;
+    --ios-canvas: #000000;
+    --ios-card: #141418;
+    --ios-card-2: #202026;
+    --ios-menu-bg: rgba(18, 18, 22, 0.94);
+    --ios-divider: rgba(255, 255, 255, 0.075);
+    --ios-shadow: none;
+    --ios-dock-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+    --ios-ink-1: #FFFFFF;
+    --ios-ink-2: #A7A7B2;
+    --ios-ink-3: #8C8C98;
+  }
+
+  .ios-snug-dock {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: var(--ios-dock-bottom);
+    z-index: 45;
+    padding: 4px;
+    border-radius: 28px;
+    border: none;
+    background: var(--ios-menu-bg);
+    backdrop-filter: blur(28px) saturate(160%);
+    -webkit-backdrop-filter: blur(28px) saturate(160%);
+    box-shadow: var(--ios-dock-shadow);
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+    will-change: transform, opacity;
+    transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+  }
+  body.dock-hidden .ios-snug-dock {
+    transform: translate3d(0, calc(100% + var(--ios-dock-bottom) + 24px), 0);
+    opacity: 0;
+    pointer-events: none;
+  }
+  body.kbd-open .ios-snug-dock { display: none !important; }
+  .ios-snug-dock-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+    width: 100%;
+    align-items: center;
+  }
+  .ios-snug-dock-tab {
+    height: 46px;
+    padding: 3px 2px;
+    border-radius: 23px;
+    border: none;
+    background: transparent;
+    font-size: 10px;
+    font-weight: 580;
+    color: var(--ios-ink-2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    white-space: nowrap;
+  }
+  .ios-snug-dock-tab.on {
+    background: var(--accent-nav-bg);
+    color: var(--accent);
+    font-weight: 660;
+  }
 }
