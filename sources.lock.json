@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T23:58:39.903Z",
+  "updatedAt": "2026-12-16T15:00:15.104Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "1139187a15c7177f082f1f9ab3f0ca08affa8773",
-      "commitDate": "2026-12-15T14:32:03-08:00",
+      "sha": "637e3adaa1adc72a38bbb80c82e1f200f239ceec",
+      "commitDate": "2026-12-15T16:45:23-08:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "425e9b04ff3f37abb03b75401cb1861e521681fa",
-      "commitDate": "2026-12-16T02:05:38+07:00",
+      "sha": "4c3e245ba35b05be63768977a7e185acb95d77d4",
+      "commitDate": "2026-12-16T17:04:44+07:00",
       "fileCount": 219
     },
     "userinterface-wiki": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "e6db2cbad96cc7ddc6ea0ee06b91a84e7fafcfad"
+      "sha": "596d64186bb4ad3142a892eeb236700e6dde8a37"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -280,7 +280,7 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "be85796d945d8cdbda1a65a811d5ed3fb1dc423f"
+      "sha": "4efd7845f98665cbc764c055fa90f3ac526ffc90"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
@@ -304,7 +304,7 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "fd4aefc097cf1b2194cbe5743cd7f73a0560cd45"
+      "sha": "7a919c4181d1648330782ce89af4e3f8d0a45354"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
