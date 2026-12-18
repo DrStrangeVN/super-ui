@@ -130,6 +130,12 @@ Read **only** the specific `SKILL.md` needed for the current task.
 |---|---|---|
 | `review-animations` | [review-animations/SKILL.md](review-animations/SKILL.md) | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned. |
 
+## ui-research
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `ui-research` | [ui-research/SKILL.md](ui-research/SKILL.md) | Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact value |
+
 ## write-swift
 
 | Skill | Entry | Purpose |

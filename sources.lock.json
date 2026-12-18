@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:43:41.685Z",
+  "updatedAt": "2026-12-18T10:15:06.095Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
-      "commitDate": "2026-12-17T04:53:14-05:00",
+      "sha": "f3df94ab4028b80b0dd9a6414c2e04c894fc23e4",
+      "commitDate": "2026-12-18T05:10:21-05:00",
       "fileCount": 7
     },
     "emil-design": {
@@ -68,9 +68,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
-      "commitDate": "2026-12-16T19:13:34+01:00",
-      "fileCount": 33
+      "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commitDate": "2026-12-17T16:15:43+01:00",
+      "fileCount": 34
     },
     "expo-ui": {
       "type": "git",
@@ -78,8 +78,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c97d6a84c8aac50ce6ba7a61749bccdacfdbfe60",
-      "commitDate": "2026-12-16T21:02:50+01:00",
+      "sha": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "commitDate": "2026-12-17T16:31:46+01:00",
       "fileCount": 32
     },
     "glisse": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "476a2f7f355f3787f9239d553344305d546c070d",
-      "commitDate": "2026-12-16T19:10:38-08:00",
+      "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca",
+      "commitDate": "2026-12-18T06:35:05+05:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a934a52d241f9c6648a153680ea52bd13eb924a1",
-      "commitDate": "2026-12-17T00:59:31+04:00",
+      "sha": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
+      "commitDate": "2026-12-17T20:51:12+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -198,9 +198,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
-      "commitDate": "2026-11-27T00:58:09+01:00",
-      "fileCount": 37
+      "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "commitDate": "2026-12-17T23:29:58+01:00",
+      "fileCount": 358
     },
     "ui-ux-local": {
       "type": "local",
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b8120d26abb98dd435d8fdc47f780e44475b357b",
-      "commitDate": "2026-12-17T11:04:58+07:00",
+      "sha": "33026f90ac8b5f9953d8e4c8c33c7c695b072d1e",
+      "commitDate": "2026-12-18T14:04:42+07:00",
       "fileCount": 220
     },
     "userinterface-wiki": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "7e8f36dde5715304f1d8a7c93f4c4e4faf9f1a86"
+      "sha": "b1e93fb2e23045f60a5e2924e4ccb567229adc5a"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -280,7 +280,7 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "4efd7845f98665cbc764c055fa90f3ac526ffc90"
+      "sha": "800d7ece06c5849706e449a2de95437cdc769bf8"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
@@ -304,13 +304,13 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "3c6720f26f784c0136162a41419627d0bf7ca6fa"
+      "sha": "72b4895e768dd6d54ba7e737413b0e48baad43a3"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "a934a52d241f9c6648a153680ea52bd13eb924a1"
+      "sha": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",
