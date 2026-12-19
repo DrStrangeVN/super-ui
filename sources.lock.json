@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:15:06.095Z",
+  "updatedAt": "2026-12-19T09:48:35.809Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f3df94ab4028b80b0dd9a6414c2e04c894fc23e4",
-      "commitDate": "2026-12-18T05:10:21-05:00",
+      "sha": "d0146aed24541332f6acd8c448cc9bc731b509cc",
+      "commitDate": "2026-12-19T04:16:17-05:00",
       "fileCount": 7
     },
     "emil-design": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca",
-      "commitDate": "2026-12-18T06:35:05+05:00",
+      "sha": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6",
+      "commitDate": "2026-12-19T00:40:54-08:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
-      "commitDate": "2026-12-17T20:51:12+04:00",
+      "sha": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "commitDate": "2026-12-18T21:48:07+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "33026f90ac8b5f9953d8e4c8c33c7c695b072d1e",
-      "commitDate": "2026-12-18T14:04:42+07:00",
+      "sha": "babcba7506f82f64221d38b2899698dcd046bced",
+      "commitDate": "2026-12-18T23:04:34+07:00",
       "fileCount": 220
     },
     "userinterface-wiki": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "b1e93fb2e23045f60a5e2924e4ccb567229adc5a"
+      "sha": "ba82e89ac0892ce47e982d5c74aca63da62794f2"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -310,7 +310,7 @@
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c"
+      "sha": "b37b8de86abf8da35698ac8a0249118959330ed6"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",
