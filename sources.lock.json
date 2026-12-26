@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:16:35.793Z",
+  "updatedAt": "2026-12-26T10:46:38.722Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a",
-      "commitDate": "2026-12-25T02:39:40+05:00",
+      "sha": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
+      "commitDate": "2026-12-26T10:02:56+08:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -198,8 +198,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
-      "commitDate": "2026-12-17T23:29:58+01:00",
+      "sha": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+      "commitDate": "2026-12-26T00:52:30+01:00",
       "fileCount": 358
     },
     "ui-ux-local": {
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e9d49eefb2d06d74e558456a66f664bd4c3e9486",
-      "commitDate": "2026-12-25T17:07:44+07:00",
+      "sha": "05005b894a4aea3a95158811623df70d3e7ce00d",
+      "commitDate": "2026-12-26T14:08:40+07:00",
       "fileCount": 226
     },
     "userinterface-wiki": {
@@ -246,8 +246,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-      "commitDate": "2026-12-24T11:56:20-05:00",
+      "sha": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "commitDate": "2026-12-25T11:04:37-05:00",
       "fileCount": 28
     }
   },
@@ -304,7 +304,7 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "98ec68bf18c56f80fe939db6ec394753a3c408b8"
+      "sha": "fb7f2bc1c312640e07843c5ed49ab9c4b0dea6e7"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
