@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:46:38.722Z",
+  "updatedAt": "2026-12-27T10:54:21.540Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -68,8 +68,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "commitDate": "2026-12-17T16:15:43+01:00",
+      "sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "commitDate": "2026-12-27T00:32:29+01:00",
       "fileCount": 34
     },
     "expo-ui": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
-      "commitDate": "2026-12-26T10:02:56+08:00",
+      "sha": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a",
+      "commitDate": "2026-12-27T02:19:25+05:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
-      "commitDate": "2026-12-19T15:47:54+01:00",
+      "sha": "0c1a63218beb7600046ab5e8b5bd6b6518468a36",
+      "commitDate": "2026-12-26T21:13:21+01:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -216,9 +216,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "05005b894a4aea3a95158811623df70d3e7ce00d",
-      "commitDate": "2026-12-26T14:08:40+07:00",
-      "fileCount": 226
+      "sha": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d",
+      "commitDate": "2026-12-27T08:07:35+01:00",
+      "fileCount": 225
     },
     "userinterface-wiki": {
       "type": "git",
@@ -304,7 +304,7 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "fb7f2bc1c312640e07843c5ed49ab9c4b0dea6e7"
+      "sha": "ec476796b2129e7f0de36c0cebcb8ca45b9c11f7"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",

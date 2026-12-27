@@ -4,23 +4,11 @@ Upstream: https://github.com/emilkowalski/skills.git
 
 Read **only** the specific `SKILL.md` needed for the current task.
 
-## animate
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `animate` | [animate/SKILL.md](animate/SKILL.md) | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupt |
-
 ## animate-expo
 
 | Skill | Entry | Purpose |
 |---|---|---|
 | `animate-expo` | [animate-expo/SKILL.md](animate-expo/SKILL.md) | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands |
-
-## animation-performance
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `animation-performance` | [animation-performance/SKILL.md](animation-performance/SKILL.md) | Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, c |
 
 ## animation-vocabulary
 
@@ -62,19 +50,13 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `emil-design-eng` | [emil-design-eng/SKILL.md](emil-design-eng/SKILL.md) | Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions an |
-
-## find-animation-opportunities
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `find-animation-opportunities` | [find-animation-opportunities/SKILL.md](find-animation-opportunities/SKILL.md) | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks "what could be ani |
+| `emil-design-eng` | [emil-design-eng/SKILL.md](emil-design-eng/SKILL.md) | Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when addin |
 
 ## fix-layout-shift
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `fix-layout-shift` | [fix-layout-shift/SKILL.md](fix-layout-shift/SKILL.md) | Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen afte |
+| `fix-layout-shift` | [fix-layout-shift/SKILL.md](fix-layout-shift/SKILL.md) | Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number |
 
 ## gestures
 
@@ -86,13 +68,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `improve-animations` | [improve-animations/SKILL.md](improve-animations/SKILL.md) | Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code |
-
-## interrupt-ui
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `interrupt-ui` | [interrupt-ui/SKILL.md](interrupt-ui/SKILL.md) | Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when |
+| `improve-animations` | [improve-animations/SKILL.md](improve-animations/SKILL.md) | Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether ` |
 
 ## learn-taste
 
@@ -117,18 +93,6 @@ Read **only** the specific `SKILL.md` needed for the current task.
 | Skill | Entry | Purpose |
 |---|---|---|
 | `prototype` | [prototype/SKILL.md](prototype/SKILL.md) | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. |
-
-## remove-animations
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `remove-animations` | [remove-animations/SKILL.md](remove-animations/SKILL.md) | Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but |
-
-## review-animations
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `review-animations` | [review-animations/SKILL.md](review-animations/SKILL.md) | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned. |
 
 ## ui-research
 
