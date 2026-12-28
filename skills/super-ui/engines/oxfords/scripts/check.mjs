@@ -15,8 +15,10 @@
 // references/review.md stay manual. Put oxfords-ignore on a line to opt it out.
 
 import { readFileSync, readdirSync, statSync } from 'node:fs';
-import { join, extname } from 'node:path';
+import { join, extname, dirname } from 'node:path';
+import { TELLS } from './lib/slop.mjs';
 import { parse, toOklch, toHex, oklchCss, hueFamily, NEUTRAL_C, SATURATED_C } from './lib/colour.mjs';
+import { findChosen, NEVER } from './lib/chosen.mjs';
 
 const EXT = new Set(['.html', '.htm', '.css', '.scss', '.jsx', '.tsx', '.vue', '.svelte', '.astro', '.mdx']);
 const SKIP = new Set(['node_modules', '.git', 'dist', '.next', 'build', 'out', 'vendor', 'coverage']);
@@ -492,9 +494,9 @@ const FILE_RULES = [
     test: s => /outline\s*:\s*(?:none|0)\b/i.test(s) && !/:focus-visible|focus-visible:|:focus-within/i.test(s) ? 1 : 0 },
   { id: 'no-reduced-motion', level: 'warn', msg: 'has animation but no prefers-reduced-motion rule',
     test: s => /@keyframes|animation\s*:|transition\s*:/i.test(s) && !/prefers-reduced-motion|motion-reduce:|motion-safe:/i.test(s) ? 1 : 0 },
-  { id: 'bone-page', level: 'fail', msg: 'bone or cream page background; the page is white, black or grey',
+  { id: 'bone-page', level: 'fail', msg: 'bone or cream page background nobody chose; use another ground, or give the reason in DESIGN.md',
     test: (s, ctx) => ctx.pages.filter(p => p.kind === 'bone') },
-  { id: 'tinted-page', level: 'warn', msg: 'tinted page background; the page is white, black or grey and the palette goes on the content',
+  { id: 'tinted-page', level: 'warn', msg: 'tinted page background; fine when the look calls for it, so give the reason in DESIGN.md',
     test: (s, ctx) => ctx.pages.filter(p => p.kind === 'tinted') },
   { id: 'warm-dark-page', level: 'info', msg: 'warm brown dark page; allowed, but the default is a neutral near-black, so make sure it was chosen',
     test: (s, ctx) => ctx.pages.filter(p => p.kind === 'warm-dark') },
@@ -558,12 +560,16 @@ function firstMatch(r, line, ctx, i) {
   return null;
 }
 
+export const RULE_IDS = new Set([...RULES, ...FILE_RULES].map(r => r.id));
+
 export function check(text) {
   const ctx = context(text);
   const found = [];
   ctx.lines.forEach((orig, i) => {
-    if (orig.length > 4000 || /oxfords-ignore/.test(orig)) return; // minified or opted out
+    if (orig.length > 4000) return; // minified
+    const ignored = /oxfords-ignore/.test(orig); // opts out of looks, never out of what is broken
     for (const r of RULES) {
+      if (ignored && !NEVER.has(r.id)) continue;
       const m = firstMatch(r, COPY_ONLY.has(r.id) ? ctx.copyLines[i] : ctx.codeLines[i], ctx, i);
       if (m) found.push({ id: r.id, level: r.level, msg: r.msg, line: i + 1, text: m[0].trim().slice(0, 80) });
     }
@@ -593,7 +599,12 @@ function main() {
     process.exit(flags.has('--help') ? 0 : 2);
   }
   const files = paths.flatMap(p => walk(p));
-  const report = files.map(f => ({ file: f, findings: check(readFileSync(f, 'utf8')) }));
+  const KNOWN = new Set([...RULE_IDS, ...Object.keys(TELLS)]);
+  const report = files.map(f => {
+    const { chosen } = findChosen(dirname(f), KNOWN);
+    return { file: f, findings: check(readFileSync(f, 'utf8')).map(x => (chosen.has(x.id) ? { ...x, level: 'info', msg: `chosen in DESIGN.md: ${chosen.get(x.id)}` } : x)) };
+  });
+  for (const r of new Set(files.flatMap(f => findChosen(dirname(f), KNOWN).refused))) console.error(`oxfords: DESIGN.md: ${r}`);
   const all = report.flatMap(r => r.findings);
   const count = l => all.filter(f => f.level === l).length;
   const [fails, warns, infos] = ['fail', 'warn', 'info'].map(count);
