@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T12:44:34.204Z",
+  "updatedAt": "2026-12-29T11:55:39.580Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "7959e91ab49718f7e82f63915193404b93ea316a",
-      "commitDate": "2026-12-28T03:23:02-05:00",
+      "sha": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+      "commitDate": "2026-12-28T19:17:44-05:00",
       "fileCount": 7
     },
     "emil-design": {
@@ -88,8 +88,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "91ea5e93786588b57c952ba28add1a4192caecc0",
-      "commitDate": "2026-12-01T17:09:31-05:00",
+      "sha": "d0d43ae76708ed82554e5d39eea7955ba7e8d747",
+      "commitDate": "2026-12-28T18:41:29-07:00",
       "fileCount": 9
     },
     "hig-agent-skills": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "4216d6b1d942f86182a098b63badabaff4019138",
-      "commitDate": "2026-12-28T09:32:00+08:00",
+      "sha": "814eac1833422d0d17069e36d81cffcf32acd73e",
+      "commitDate": "2026-12-29T14:49:19+05:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "42c55c5e1be513ae0229df1a328816b6bd116e62",
-      "commitDate": "2026-12-28T11:10:51+04:00",
+      "sha": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
+      "commitDate": "2026-12-29T03:12:15+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -216,8 +216,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "336a501bafa5d34c3d91f39b45d35636d410252b",
-      "commitDate": "2026-12-27T23:07:14+01:00",
+      "sha": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "commitDate": "2026-12-29T05:06:52+01:00",
       "fileCount": 225
     },
     "userinterface-wiki": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "00175f65234c390cb963ef6c8765bc6dedbe9a22"
+      "sha": "9c45c505968664ea670574dace01c7d2dde6b6ee"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -280,13 +280,13 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "89204a69c8cfa63369fdf300cd89540144ec69be"
+      "sha": "3449ee2afce2965a33cfc4601446dc8572bb48d7"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
       "branch": "main",
       "role": "Spring-physics & gesture animation runtime for React/Web",
-      "sha": "95c12c662dafdc03a923567d930a132b33e585f4"
+      "sha": "48cb2b27b8ab3d16e41752e0017fd3193d959251"
     },
     "motion-primitives": {
       "repo": "https://github.com/ibelick/motion-primitives.git",
@@ -304,13 +304,13 @@
       "repo": "https://github.com/radix-ui/primitives.git",
       "branch": "main",
       "role": "Accessible unstyled UI primitives for React",
-      "sha": "908134eaca6e6c7cf2376b20729ae8a218c72600"
+      "sha": "c86dc05ec93f24ef1a1475d551124abd7335365a"
     },
     "shadcn-ui": {
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "42c55c5e1be513ae0229df1a328816b6bd116e62"
+      "sha": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",
