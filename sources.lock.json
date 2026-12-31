@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:29:06.778Z",
+  "updatedAt": "2026-12-31T11:50:31.505Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d2e4edd648dd8b58386ffdcb821246eb4de66169",
-      "commitDate": "2026-12-30T02:37:22-05:00",
+      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "commitDate": "2026-12-31T03:51:19-05:00",
       "fileCount": 7
     },
     "emil-design": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "57b2f9a7cefbac87e2dd127106fe0a60e7b96e9e"
+      "sha": "3117d3a29f412379dc9c77c84275eadec6a521fa"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -280,13 +280,13 @@
       "repo": "https://github.com/lucide-icons/lucide.git",
       "branch": "main",
       "role": "Clean uniform 1.5px/2px SVG icon set",
-      "sha": "aa2cb4d01ddbd1362ddc5d5e73e927067cbac9cb"
+      "sha": "3a60c05e8923a2a8467d197a3d1d8ab0adc75ae1"
     },
     "motion": {
       "repo": "https://github.com/motiondivision/motion.git",
       "branch": "main",
       "role": "Spring-physics & gesture animation runtime for React/Web",
-      "sha": "084978caa83b309b5b26a3fe6bf9dd03b829fd90"
+      "sha": "50300ac431f071ce3cc063a16f4712bcbac0e99f"
     },
     "motion-primitives": {
       "repo": "https://github.com/ibelick/motion-primitives.git",
