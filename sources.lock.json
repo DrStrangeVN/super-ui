@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:50:31.505Z",
+  "updatedAt": "2027-01-01T12:03:34.184Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
-      "commitDate": "2026-12-31T03:51:19-05:00",
+      "sha": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
+      "commitDate": "2027-01-01T05:19:14-05:00",
       "fileCount": 7
     },
     "emil-design": {
@@ -68,9 +68,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
-      "commitDate": "2026-12-27T00:32:29+01:00",
-      "fileCount": 34
+      "sha": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "commitDate": "2027-01-01T12:40:58+01:00",
+      "fileCount": 36
     },
     "expo-ui": {
       "type": "git",
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
-      "commitDate": "2026-12-29T23:03:04+08:00",
+      "sha": "9675a0585dc029209807bc9cf8ae61a3a0999ca2",
+      "commitDate": "2027-01-01T13:29:43+05:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -128,8 +128,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "46f3c57bdbdf8667df2722cd2ae8a2ea6fde9df6",
-      "commitDate": "2026-12-29T22:04:31+01:00",
+      "sha": "e52d6b0e8a73d7ada534e7db0130e9b2a3c4256c",
+      "commitDate": "2027-01-01T11:15:13+01:00",
       "fileCount": 62
     },
     "liquid-glass-apple": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
-      "commitDate": "2026-12-29T03:12:15+04:00",
+      "sha": "8e277dbcc3cb2753c3f0354455338f68443e63f8",
+      "commitDate": "2027-01-01T13:33:51+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "3117d3a29f412379dc9c77c84275eadec6a521fa"
+      "sha": "c6fc81855174cd2507dbbe6ee727897b8a42bd5e"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -310,7 +310,7 @@
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c"
+      "sha": "8e277dbcc3cb2753c3f0354455338f68443e63f8"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",

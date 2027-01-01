@@ -52,6 +52,12 @@ Read **only** the specific `SKILL.md` needed for the current task.
 |---|---|---|
 | `emil-design-eng` | [emil-design-eng/SKILL.md](emil-design-eng/SKILL.md) | Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when addin |
 
+## find-me-a-prompt
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `find-me-a-prompt` | [find-me-a-prompt/SKILL.md](find-me-a-prompt/SKILL.md) | Look at a project and find which prompts from aiforui.dev/prompts are worth running on it, then run the one you pick. |
+
 ## fix-layout-shift
 
 | Skill | Entry | Purpose |
