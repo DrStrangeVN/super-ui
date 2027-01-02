@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:03:34.184Z",
+  "updatedAt": "2027-01-02T11:01:28.570Z",
   "engines": {
     "anthropic-frontend": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
-      "commitDate": "2027-01-01T05:19:14-05:00",
+      "sha": "59f89e525fb95a842ab7f2115a747b5fcc91e738",
+      "commitDate": "2027-01-02T05:38:18-05:00",
       "fileCount": 7
     },
     "emil-design": {
@@ -68,8 +68,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
-      "commitDate": "2027-01-01T12:40:58+01:00",
+      "sha": "f5ea3bc7340940483154e298c5c30905bad43b94",
+      "commitDate": "2027-01-01T20:28:50+01:00",
       "fileCount": 36
     },
     "expo-ui": {
@@ -88,8 +88,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d0626ab113fadefb6929ab5d9c21221aa0aa6540",
-      "commitDate": "2026-12-29T20:27:05-07:00",
+      "sha": "f892d1a5e4c8db9450472cf3b0c45573a2686f0c",
+      "commitDate": "2027-01-01T12:55:52-07:00",
       "fileCount": 9
     },
     "hig-agent-skills": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "9675a0585dc029209807bc9cf8ae61a3a0999ca2",
-      "commitDate": "2027-01-01T13:29:43+05:00",
+      "sha": "a4c486206b5f17c7aab885bc314046352c62877a",
+      "commitDate": "2027-01-02T13:11:55+09:00",
       "fileCount": 62
     },
     "interface-design": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "8e277dbcc3cb2753c3f0354455338f68443e63f8",
-      "commitDate": "2027-01-01T13:33:51+04:00",
+      "sha": "9e3d25c63d68a5ea920675164d574a1a7b495029",
+      "commitDate": "2027-01-01T23:42:00+04:00",
       "fileCount": 31
     },
     "swift-ios-ui": {
@@ -216,9 +216,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
-      "commitDate": "2026-12-29T05:06:52+01:00",
-      "fileCount": 225
+      "sha": "4904191fb2b6a56c90d6b8cd10c50462a578dd29",
+      "commitDate": "2027-01-02T14:04:44+07:00",
+      "fileCount": 227
     },
     "userinterface-wiki": {
       "type": "git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/mui/base-ui.git",
       "branch": "master",
       "role": "Unstyled accessible React primitives (Radix successor)",
-      "sha": "c6fc81855174cd2507dbbe6ee727897b8a42bd5e"
+      "sha": "eabefc30635eeb22ba786884f0a6cf1fff9c85e7"
     },
     "coss-ui": {
       "repo": "https://github.com/cosscom/ui.git",
@@ -310,7 +310,7 @@
       "repo": "https://github.com/shadcn-ui/ui.git",
       "branch": "main",
       "role": "Copy-paste composable React/Tailwind component architecture",
-      "sha": "8e277dbcc3cb2753c3f0354455338f68443e63f8"
+      "sha": "9e3d25c63d68a5ea920675164d574a1a7b495029"
     },
     "sonner": {
       "repo": "https://github.com/emilkowalski/sonner.git",
@@ -322,7 +322,7 @@
       "repo": "https://github.com/tailwindlabs/tailwindcss.git",
       "branch": "main",
       "role": "Utility-first CSS engine & v4 design token compiler",
-      "sha": "4a74dde2ee972de7f58548ac6f8b626ffc19f002"
+      "sha": "8a3dafaf06e170d6c14ae795f2f569bd4c1b8c37"
     },
     "tremor": {
       "repo": "https://github.com/tremorlabs/tremor.git",
